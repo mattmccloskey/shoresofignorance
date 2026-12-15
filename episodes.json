@@ -3108,12 +3108,403 @@
     "appleUrl": "https://podcasts.apple.com/us/podcast/ep-204-dreams-are-like-a-rothko/id1438899219?i=1000665390213",
     "spotifyUrl": "https://open.spotify.com/episode/3HMPyjTvhlrprpWp0cWmKi",
     "fullDescription": "Matt sat in his car as tears formed in his eyes. It was probably grief, but where did it come from? Was it a thought, a memory, or something harder to explain?\n\nReferences:\nThe Master and His Emissary - https://a.co/d/bqzulUQ\nPeople of the Lie - https://a.co/d/2faPxsZ\nMetaphors We Live By - https://a.co/d/i7rZKd0\nC.S. Lewis - https://www.goodreads.com/quotes/3058-to-love-at-all-is-to-be-vulnerable-love-anything\n\nAll Matt’s Links - https://solo.to/mattmccloskey\nAll Michael’s Links - https://solo.to/michaelvaclav",
-    "keyQuotes": [],
-    "resources": [],
-    "factChecks": [],
-    "futureThreads": [],
-    "transcript": null,
-    "updatedAt": "2026-10-30T14:44:32.947Z"
+    "keyQuotes": [
+      {
+        "text": "wish there was a place I could find a hat that had bitcoin on it.",
+        "speaker": "Michael",
+        "timestamp": "0:33"
+      },
+      {
+        "text": "You have Medici roasting now available in H e B.",
+        "speaker": "Matt",
+        "timestamp": "0:49"
+      },
+      {
+        "text": "I feel like my thoughts have been primarily in a dreamlike state lately.",
+        "speaker": "Matt",
+        "timestamp": "2:04"
+      },
+      {
+        "text": "And those things hit me like a wrecking ball. I just stood there and I didn't want to leave.",
+        "speaker": "Matt",
+        "timestamp": "2:25"
+      },
+      {
+        "text": "It seems to work more like a dream works like it hits you and you don't know what it's about.",
+        "speaker": "Matt",
+        "timestamp": "2:25"
+      },
+      {
+        "text": "The articulation comes second.",
+        "speaker": "Matt",
+        "timestamp": "2:25"
+      },
+      {
+        "text": "I had two friends that lived on the street, and I remember come seeing them",
+        "speaker": "Michael",
+        "timestamp": "11:15"
+      },
+      {
+        "text": "I know who I am, but yet I don't know who I am.",
+        "speaker": "Michael",
+        "timestamp": "15:12"
+      },
+      {
+        "text": "We dismiss ourselves because that's so much easier than engaging ourselves.",
+        "speaker": "Matt",
+        "timestamp": "16:49"
+      },
+      {
+        "text": "like I am a murderer. Like I can, that is, I am capable of that.",
+        "speaker": "Michael",
+        "timestamp": "19:04"
+      },
+      {
+        "text": "you have to be able to see yourself as the Nazi guard at Auschwitz because you are capable of that.",
+        "speaker": "Matt",
+        "timestamp": "20:33"
+      },
+      {
+        "text": "And as I'm looking at them, they turn around and look at me, and it's me. And I woke up.",
+        "speaker": "Matt",
+        "timestamp": "20:33"
+      },
+      {
+        "text": "a songwriter writes a song. It's not really that way. Songwriter sort of discovers a song",
+        "speaker": "Matt",
+        "timestamp": "24:32"
+      },
+      {
+        "text": "why did I not see that? But it's like that all the time.",
+        "speaker": "Matt",
+        "timestamp": "29:03"
+      },
+      {
+        "text": "truth is something more like experience.",
+        "speaker": "Matt",
+        "timestamp": "32:33"
+      },
+      {
+        "text": "he says that all of language, every word, is a metaphor for something that you can experience with one of your senses.",
+        "speaker": "Matt",
+        "timestamp": "34:25"
+      },
+      {
+        "text": "I get to experience this. If I was not here, I would not get to experience this.",
+        "speaker": "Michael",
+        "timestamp": "40:25"
+      },
+      {
+        "text": "And it was like God telling me that he loved me. I just lost it.",
+        "speaker": "Michael",
+        "timestamp": "45:27"
+      },
+      {
+        "text": "I don't know that you necessarily fall out of love. I think you just learn how to protect yourself from it.",
+        "speaker": "Matt",
+        "timestamp": "49:47"
+      },
+      {
+        "text": "To love at all is to be vulnerable.",
+        "speaker": "Matt",
+        "timestamp": "51:01"
+      },
+      {
+        "text": "And to protect yourself is in a sense to engineer your death.",
+        "speaker": "Matt",
+        "timestamp": "51:42"
+      },
+      {
+        "text": "The line between good and evil is drawn down the heart of every man.",
+        "speaker": "Matt",
+        "timestamp": "52:49"
+      },
+      {
+        "text": "to protect them from it is to steal from them.",
+        "speaker": "Matt",
+        "timestamp": "57:05"
+      },
+      {
+        "text": "I wonder if it's true that pain is the only kind of information.",
+        "speaker": "Matt",
+        "timestamp": "59:08"
+      },
+      {
+        "text": "Maybe to the extent that our species works, it is the greatest act of altruism of all time",
+        "speaker": "Matt",
+        "timestamp": "62:31"
+      }
+    ],
+    "resources": [
+      {
+        "title": "Ep 203: Objective Fiction",
+        "description": "The previous episode, which Matt refers to as last week's conversation about objectivity.",
+        "url": "https://shoresofignorance.com/episodes/203/"
+      },
+      {
+        "title": "Ep 205: Plato's Postmodern Cave Shadows",
+        "description": "The next episode, which picks up metaphor and shared reality.",
+        "url": "https://shoresofignorance.com/episodes/205/"
+      },
+      {
+        "title": "Mark Rothko",
+        "description": "The painter of color field works that Matt compares to dreams.",
+        "url": "https://en.wikipedia.org/wiki/Mark_Rothko"
+      },
+      {
+        "title": "Carl Jung",
+        "description": "The psychologist whose idea of the shadow Matt uses to describe the part of us we cannot consciously reach.",
+        "url": "https://en.wikipedia.org/wiki/Carl_Jung"
+      },
+      {
+        "title": "The Master and His Emissary",
+        "description": "Iain McGilchrist's book, which Matt cites on language as metaphor.",
+        "url": "https://en.wikipedia.org/wiki/The_Master_and_His_Emissary"
+      },
+      {
+        "title": "People of the Lie",
+        "description": "M. Scott Peck's book, which Matt was reading and which includes the story of the spider phobia.",
+        "url": "https://en.wikipedia.org/wiki/People_of_the_Lie"
+      },
+      {
+        "title": "Metaphors We Live By",
+        "description": "The book by George Lakoff and Mark Johnson that Michael says he picked up.",
+        "url": "https://en.wikipedia.org/wiki/Metaphors_We_Live_By"
+      },
+      {
+        "title": "The Four Loves",
+        "description": "The C.S. Lewis book that contains the passage on love and vulnerability that Matt reads.",
+        "url": "https://en.wikipedia.org/wiki/The_Four_Loves"
+      },
+      {
+        "title": "Ecclesiastes",
+        "description": "The biblical book Michael says he has been reading.",
+        "url": "https://en.wikipedia.org/wiki/Ecclesiastes"
+      },
+      {
+        "title": "Pietà (Michelangelo)",
+        "description": "The sculpture Michael brings up through Peterson's point about a mother giving her child to the world.",
+        "url": "https://en.wikipedia.org/wiki/Piet%C3%A0_(Michelangelo)"
+      },
+      {
+        "title": "Sovereign Goods",
+        "description": "Matt's store, which Michael plugs with the Bitcoin hat joke at the start.",
+        "url": "https://sovereigngoods.shop"
+      },
+      {
+        "title": "Medici Roasting",
+        "description": "Michael's coffee company, which Matt says is now available at H-E-B.",
+        "url": "https://mediciroasting.com"
+      }
+    ],
+    "factChecks": [
+      {
+        "claim": "You have Medici roasting now available in H e B.",
+        "status": "Verified",
+        "explanation": "Medici is Michael's coffee roasting company, and he says the H-E-B rollout should happen that week."
+      },
+      {
+        "claim": "who Mark Rothko is? He's a painter. He famously paints, basically squares, colored squares.",
+        "status": "Verified",
+        "explanation": "Mark Rothko was known for large canvases of stacked rectangles of color."
+      },
+      {
+        "claim": "I went to the Met in New York and they had a couple of Rothkos there.",
+        "status": "Verified",
+        "explanation": "The Metropolitan Museum of Art in New York holds Rothko paintings in its collection."
+      },
+      {
+        "claim": "he calls that the shadow. It's all of you that you don't really have access to.",
+        "status": "Verified",
+        "explanation": "In Jungian psychology the shadow is the unconscious part of the personality that the conscious mind does not recognize."
+      },
+      {
+        "claim": "I'm reading a book called the People of the Lie, which is written by a psychiatrist named Scott Peck.",
+        "status": "Verified",
+        "explanation": "People of the Lie (1983) is by psychiatrist M. Scott Peck, who also wrote The Road Less Traveled."
+      },
+      {
+        "claim": "there's one chapter, it's called, I think, the Curious Case of the Spider Phobia.",
+        "status": "Needs Context",
+        "explanation": "The chapter in People of the Lie is titled The Case of the Spider. Matt hedged the title himself."
+      },
+      {
+        "claim": "at the end, the lady says, it's like, I feel like I'm in a web. And the psychologist was like, I've been waiting for you to say that.",
+        "status": "Needs Context",
+        "explanation": "This refers to the spider case in People of the Lie, in which a patient named Billie comes to see her fear as being caught in a web. The detail that the therapist waited years to hear it comes from Michael and Matt's retelling."
+      },
+      {
+        "claim": "It's out on my Spotify. It's called Tearing down the Dam.",
+        "status": "Verified",
+        "explanation": "Matt says the song came out of his dream about the house on the cliff."
+      },
+      {
+        "claim": "I think Iain McGilchrist makes this point in the Master and His Emissary, but he says that all of language, every word, is a metaphor",
+        "status": "Verified",
+        "explanation": "McGilchrist argues in The Master and His Emissary that language is rooted in metaphor and embodied experience."
+      },
+      {
+        "claim": "There's another book called Metaphors we live by",
+        "status": "Verified",
+        "explanation": "Metaphors We Live By (1980) is by George Lakoff and Mark Johnson."
+      },
+      {
+        "claim": "Here's C.S. Lewis's response to that question. To love at all is to be vulnerable.",
+        "status": "Verified",
+        "explanation": "The passage is from chapter 4 of The Four Loves (1960), and Matt reads it closely."
+      },
+      {
+        "claim": "as Solzhenitsyn says, in the heart of every man. The line between good and evil is drawn down the heart of every man.",
+        "status": "Needs Context",
+        "explanation": "In The Gulag Archipelago, Solzhenitsyn wrote that the line dividing good and evil cuts through the heart of every human being. Matt's wording is a close paraphrase."
+      },
+      {
+        "claim": "I sent him this Elon Musk snippet where it says, like, starting a business is like chewing on glass",
+        "status": "Needs Context",
+        "explanation": "Musk has quoted a friend saying starting a company is like staring into the abyss and eating glass, from a 2013 interview with Sal Khan. Chewing is Michael's paraphrase, and the other part he was trying to recall is staring into the abyss."
+      },
+      {
+        "claim": "It'll be 18 years September 2nd.",
+        "status": "Verified",
+        "explanation": "Michael says his business will turn 18 on September 2nd, a few weeks after this August 2024 recording."
+      },
+      {
+        "claim": "he was in Buddha at the time. It was Siddhartha",
+        "status": "Verified",
+        "explanation": "The Buddha was born Siddhartha Gautama, and the story says he left his sheltered palace and saw old age, sickness and death."
+      },
+      {
+        "claim": "I think Lost Boys is the Peter Pan.",
+        "status": "Verified",
+        "explanation": "The Lost Boys are the children in Peter Pan. In Pinocchio the boys go to the Land of Toys, also called Pleasure Island."
+      }
+    ],
+    "futureThreads": [
+      {
+        "title": "Dreams and Rothko",
+        "body": "Matt on a dreamlike state (2:04), Jung's shadow (2:25), Rothko at the Met (2:25) and thinking in art (2:25)."
+      },
+      {
+        "title": "Grief as a Dream",
+        "body": "Matt's father (2:25), pulling into the driveway (2:25), the grief bringing the thought (2:25) and articulation coming second (2:25)."
+      },
+      {
+        "title": "Symbols Shared and Personal",
+        "body": "Michael on complex symbols (11:15), the street named Justin (11:15) and Alison's art journaling (11:15)."
+      },
+      {
+        "title": "Not Knowing Ourselves",
+        "body": "Alice in Wonderland (14:02), the paradox of knowing yourself (15:12) and dismissing ourselves (16:49)."
+      },
+      {
+        "title": "The Shadow and Our Capacity for Harm",
+        "body": "Michael's meditation under water (18:03), being a murderer (19:04), TDCJ (19:04) and the Nazi guard (20:33)."
+      },
+      {
+        "title": "The House on the Cliff",
+        "body": "Matt's dream during his divorce (20:33), the shadowy figure who is himself (20:33) and Tearing Down the Dam (23:15)."
+      },
+      {
+        "title": "Songs and Ideas That Solidify",
+        "body": "Discovering a song (24:32), Michael on ideas going through his fingers (26:00) and People of the Lie (27:43)."
+      },
+      {
+        "title": "Seeing What Is Obvious",
+        "body": "The masks requested sign (29:03), Magic Eye pictures (29:03) and being obvious to yourself (29:03)."
+      },
+      {
+        "title": "Experience Over Information",
+        "body": "Maturing and having kids (31:40), objectivity (32:33), trout fishing (33:14) and starting a business (33:37)."
+      },
+      {
+        "title": "Metaphor and Language",
+        "body": "McGilchrist on metaphor (34:25), grasping a thought (34:58), dark matter (36:02) and Metaphors We Live By (37:32)."
+      },
+      {
+        "title": "Engaging What We Ignore",
+        "body": "Shutting ourselves off (38:27), Jung on knowing yourself (39:49) and Ecclesiastes (40:25)."
+      },
+      {
+        "title": "Pain, Business and Being Loved",
+        "body": "Running a business for 18 years (42:18), chewing on glass (42:45), Peter Pan (42:45) and hearing I love you at Westland (45:27)."
+      },
+      {
+        "title": "Love and Vulnerability",
+        "body": "Unconditional love for a baby (47:03), falling out of love (49:12), protecting yourself from love (49:47) and C.S. Lewis (51:01)."
+      },
+      {
+        "title": "Children and Letting Go",
+        "body": "Bringing a child into this world (52:06), the Nazi guard test (52:49), the Pieta (55:34) and Siddhartha (57:13)."
+      },
+      {
+        "title": "Pain, Family and Altruism",
+        "body": "Pain as information (59:08), structures and monogamy (60:05), the greatest act of altruism (62:31) and the hardest thing (63:32)."
+      }
+    ],
+    "transcript": "[0:19] Matt: Are we ready? We\n[0:21] Michael: are so ready.\n[0:21] Matt: So ready to go\n[0:22] Michael: to the shores.\n[0:23] Matt: To the shores. Cheers.\n[0:28] Michael: Welcome, everybody.\n[0:29] Matt: Yeah, welcome.\n[0:30] Michael: Yeah, man. You know what I've always wanted?\n[0:33] Matt: What? I\n[0:33] Michael: wish there was a place I could find a hat that had bitcoin on it. I almost did a great commercial there.\n[0:41] Matt: Yeah, it was pretty good. Yeah. Thanks for the shout out. Sovereign goods, y'all. Get you some. Get\n[0:46] Michael: you some.\n[0:47] Matt: And stack\n[0:49] Michael: sets,\n[0:49] Matt: staircuts. You have Medici roasting now available in H e B.\n[0:55] Michael: Yeah. So it should be this week. Is all rolling out all week long, so\n[0:58] Matt: that's super exciting.\n[0:59] Michael: It is really cool. It's kind of like, I don't know. H-E-B. Such a great chain of grocery stores.\n[1:06] Matt: Yeah.\n[1:07] Michael: Kind of fun to be a part of. I\n[1:08] Matt: love H e B.\n[1:08] Michael: I do, too. Tortillas are the best ever. I don't know any other tortillas. They really\n[1:12] Matt: are the best flour tortillas you can get.\n[1:15] Michael: Yeah.\n[1:15] Matt: From heb. And it used to be that if you rolled up to the tortilla station, you could be like, can I get one? Hot off the press. And they'd give you one.\n[1:23] Michael: Oh, not anymore.\n[1:24] Matt: They stopped doing that during COVID And I asked recently, and they were like, no, still. Covid rules.\n[1:29] Michael: Oh, no.\n[1:30] Matt: And it's just like, stupid, stupid. So I have to buy the tortillas and then pull one out of the bag. Eat it while I'm shopping.\n[1:38] Michael: That's hilarious.\n[1:39] Matt: Yeah. So, yeah, that's that.\n[1:46] Michael: Yeah, I'm kind of. We have two different directions we want to go today, but we don't. Yeah.\n[1:52] Matt: Where do you want to\n[1:52] Michael: go? It's like either dreams or violence or dreamy violence.\n[1:56] Matt: Dreamy violence\n[1:58] Michael: or violent dreaming.\n[2:01] Matt: Well, we can start with the dream.\n[2:03] Michael: Yeah, I like that.\n[2:04] Matt: See where that might go. I was. We were talking before the podcast, and I said something like, I feel like my thoughts have been primarily in a dreamlike state lately. And I'm trying to figure out how to get back into this.\n[2:23] Michael: Tell a story about when you pulled up to your house.\n[2:25] Matt: Oh, right. Well, let me preface it with. What I'm going to talk about is it comes from, I think, sort of a Carl Jung, a Jungian sort of perspective of the psyche in which you kind of have two parts. One is a sort of dreamlike part. I think he calls that the shadow. It's all of you that you don't really have access to. You can't consciously access it, but it's there nonetheless. And then you have the part of you that you would generally consider your consciousness, which is the part of you that thinks and the part of you that observes. And I've always had really vivid dreams at night when I sleep, But our dream. And when you sleep, your dreams are your way of thinking while you're asleep, your way of processing. And you don't do that. Well, you're unconscious, right? So you don't do that with your conscious sort of thinking process. You do it with this very bizarre dreamlike process, which is almost something more like. Because you have a dream and you might ask, like, what does that dream mean? You know, what is that about? That was crazy. But it's interesting because I think it's like. It's like you're thinking in art because you could ask the same question, and we do all the time about art. Like, you know who Mark Rothko is? He's a painter. He famously paints, basically squares, colored squares. I always thought it was kind of stupid. And then a number of years ago, I went to the Met in New York and they had a couple of Rothkos there. And those things hit me like a wrecking ball. I just stood there and I didn't want to leave. I just stared at this. And I choose to him as an example because it's abstract. It's not a picture of something, it's something else. But it's packed with emotional content. I can't explain to you why that is. It just is. And of course it's that way. Otherwise we wouldn't be hanging it in the Met. But you could ask, well, what is this about? What is this of? What does this mean? Just like you would of your dreams. But the meaning, making of it, since making of it is far less important than the fact that it has power in it. Your dreams have power in them, too, whether you interpret them or not, whether you make sense of them or not. I think a lot of my conscious mind, I sort of consider it under my control. Like I'm. I direct my thoughts, I think things. And then there are, you know, actions and reactions that occur as a consequence of those. There's almost like the dreamlike things that happen as a consequence of a thought, but lately it seems to be inverted. And so I told you this story about. I've noticed this aspect of. This dreamlike aspect of grief. You know, my dad passed away about a year and a half ago, and I have been experiencing grief. And it's strange because grief seems to be a bit backward. Like, you Might think, You know, oh, I stumbled across this. Well, I've got my dad's guitar hanging on my wall here, you know, and I come in and I see it and I think about him and I get sad that that's how grief works. But it doesn't seem to work that way. It seems to work more like a dream works like it hits you and you don't know what it's about. What is what, what is happening right now? I feel so like yesterday evening I was coming home, it's about 8 o' clock and house was empty, my kids were at their mom's and I was going to be alone for the night. And so I pulled up into my driveway and suddenly some like my. I just teared up and I got teary eyed and sad and you know the kind of things that come along with tears, like your face contorts and you feel this sort of tension and pressure in your body. And it was, it was odd because I had not had a conscious thought or an experience or an interaction with something that would seem likely to bring on grief. And so I kind of sat with it and I thought, well, what is, what is. I had to ask myself, what is this? What is this about? What am I feeling? What am I sad about? Why am I tearing up? And had to really kind of almost like interpreting a dream. I had to encounter the grief and almost ask it what it was about. And you know, what I sort of concluded was I had this very long series of thoughts that were very semi conscious. As I was pulling up into my driveway, I saw my home. And I love my home, I love my house. And, and I had that feeling of admiration and like I'm glad that I'm home. I love where I live. And then I had this feeling of I want to. It's like, like you do when you love something you like. You think, I want to do something for it. Thought I want to work on, maybe I'll work on my house this weekend, do some things that I've been wanting to do around the house, you know, little construction projects or repair things or whatnot. And that was a very positive, hopeful thing. And it was inside of that thought. And I did not have this thought consciously. The grief brought me this thought. But inside of that thought was a realization that everything else I do for the rest of my life, my dad won't be here to see was joy. And in the middle of that joy, you know, joy and love and in the middle of that loss. But the grief came and I had to learn that from the grief. I didn't have an articulated thought that made me feel the grief. And I feel this. This. I have this sense that a lot of my. A lot of my conscious, a lot of my psyche these days is led by the dream. And then I have to find out what it means. The articulation comes second. Just like what, you know, whatever I felt when I saw that Rothko, and whatever you might write about what a Rothko is and why it's famous, it only comes after you experience it. You don't. You know, art is not propositional in that you set out to make. You don't describe it before you make it. I mean, maybe you could, but the power comes from the art. And you consult the art to understand what it means. You don't consult the artist. You might. That could be an interesting conversation. But you have to go to the art and consult it about its own meaning. And so much of my inner life, I think, for the last little bit, has been like that. Like, I feel things. I. I might feel great hope and great excitement and great joy, or I might feel great sadness or anxiousness or anger or despair or desire, but none of it seems to be about anything. I can't grasp what it's about. It's not obvious as much as you might say, well, of course you're feeling grief. Your father died and he was one of the closest people to you in your life. But it doesn't seem that way to me. Like, I don't experience it that way. I'm experiencing it. Like, so many of my emotions and my thoughts, they emerge out of the dreamlike state, and then I have to learn from them.\n[11:15] Michael: I like just hearing you describe that. It just kind of makes me think of different levels of symbols or symbology, is that there's some symbols that are very complex and have lots of different meanings, but there's a specific meaning that's standing out to you right now. Like your house. Yeah. Has lots of different meanings. And so it would be confusing because that symbol is a lot more complex. You know, like your dad's guitars is a little bit less complex. It's like, oh, that's my dad. Or it could be I'm missing a guitar. But why am I looking at this specific guitar? And it's making me feel that way. So it might be a little bit more approachable at the beginning, you know, So I think it's. It's the same thing with dreams, too. It's like there's. They tend to be very complex in the way that they present things to us. And like, oh, what are dreams? Don't mean anything. It's like. It's like, no, something's going on inside you to. To kind of draw this. These different conclusions or ways in which these different symbols are interacting. And just thinking about symbols and that there's shared symbols, and there's also unique individual symbols. You know, like, even we were driving, we were talking about a bunch of stuff, and, you know, I turned right onto Justin. And that street means something to me and doesn't mean the same thing to you. You know, I had two friends that lived on the street, and I remember come seeing them, and there's a lot of great, you know, play volleyball and that apartment, you know? You know, so there was. There was something. There was a meaning embedded in that street that wasn't embedded for you, you know, but we also might share the same symbol as far as, like, Austin, you know, like, something about Austin that we may have a. Have a. Have a shared experience as well as individual experiences of. Of that, you know, So I think it's fascinating because, like, when you start getting underneath some of those more apparent symbols, it gets a little bit more difficult to really figure out, like, what's going on? Why am I reacting this way to this specific thing? And then it makes me think of, like, Alison and her art journaling. And, you know, we pull out these different pictures, and then you put them on this page, and then you start to interpret what it is. It's like you don't know why that picture was more apparent to you or stuck out to you more than another picture. And it's very. It's just such a great creative aspect because it did draw your attention for some reason. Um, and, you know, I think that's. I think that's the kind of. It's. It's intimidating for people to think to, like, explore that because it seems meaningless. You know, it's like, why am I crying? Oh, I'm not crying. I was just that. Just being dumb,\n[13:53] Matt: right? You\n[13:54] Michael: know, it's like, no, like, you. You felt something there. Like, what. What was that? You know, I think that's cool that you dug in a little bit.\n[14:02] Matt: Well, I think, you know, Alison's art journaling. The. I've done it once with her in one of her classes, and she tells you to take magazines and cut out something like 12 pictures and to not think about it. Just whatever grabs your attention, like, calls out to you, clip it. And I think what she's trying to do is to get you into. To pull out of yourself the parts of you that you're not aware of. Because I think one of the reasons that we dream is that we have thoughts that we don't have words for. We have thoughts that are much more developed than our ability to articulate them. And so we dream in these sort of Alice in Wonderland type crazy conundrums of stories and imagery because we don't have the words for those parts of our thoughts. And, you know, don't you say, I know myself, but I don't know myself?\n[15:12] Michael: Yeah, I know who I am, but yet I don't know who I am.\n[15:15] Matt: Yeah, I mean, that's a paradox that sits at the core of each one of us. And I think that most. Most of us, to the extent that we suffer neurosis, are unwilling to admit that and unwilling to spend time looking at what is going on in us that we don't have. We are not yet mature enough to understand, not yet articulate enough to describe. And in a sense, we can't really even think about it. And maybe it is something like a downstream consequence of becoming a literate society. We tend to think that we think in words, that our thoughts occur at that level of articulation, and they don't. Some of them do. Like you might sit down and try to think about a solution to a problem, and maybe it works that way, but even then you kind of know it doesn't. Because if you're working on a really hard problem, you most likely are going to solve it when you take your attention off of it.\n[16:25] Michael: Start telling yourself a story in a sense, like, okay, what if this were something else? And you start playing with ideas and images. Even a lot of the great experiments come from having kind of a eureka. Moment of, whoa, where'd that come from?\n[16:49] Matt: Yeah, but it is hard. It's hard to. It's hard to look at ourselves, especially when we don't know how, we don't know the words to use. It's hard to. You know, I think mostly we don't want to interpret dreams or even really hear about each other's dreams because they're just so bizarre. And what is it trying to tell us? It's just much easier to dismiss them as if they don't mean anything than it is to engage them. I think that we are like that to ourselves. We dismiss ourselves because that's so much easier than engaging ourselves. I mean, it's not. It's not really pleasant because, well, this is Jung's idea of the shadow you know, a lot of the stuff in there is dark. A lot of the stuff in there, you have to admit. Oh shit. I am like my father or my mother or I am exactly like this other person that I don't want to be. And I don't behave in the ways that I want to behave. And in some senses I'm my own worst enemy. And you don't want to look at that stuff.\n[18:03] Michael: Yeah, there's exercise I do when I meditate is. It's like I kind of. I kind of see myself floating on water, you know. And so like above the water is sort of consciousness, you know, it's like where you think thoughts and ideas and. And I just picture myself like going underwater and then it's like just different images pop into my. Pop into my head, you know, and, and kind of depending. I might just let the images kind of come and go or whatever, or I might stop one and be like, like what is that? And ask a question of it or allow it to play the story out in my head, you know. And it's like I do see this sort of again, kind of like the conscious and unconscious and the shadow. It's sort of. There's all these things happening underneath the surface and a lot of times we don't want to look at them. And that's something that is really good and helpful to do because like sometimes like we might be afraid of an image that actually is freeing from for us, you know?\n[19:03] Matt: Yeah,\n[19:04] Michael: it's like, you know, it's. You know, you close your eyes and you know, you see yourself murdering somebody or something like that, you know, and it's like, oh, that was horrible. You know, it's like, but why not ask the questions like, why am I murdering someone? Who is this someone that I'm murdering? You know, it's like maybe that person is a symbol of something that you need to kill off in yourself. But you're just so stuck up on that really difficult image of, you know, that, that murdering motif, you know, And I think that's, I think that's scary for us too because like, because we also recognize in ourselves if, I mean, I think everyone should be able to do that is like, like I am a murderer. Like I can, that is, I am capable of that. And, and that's, that's not a very. I mean that was something. I said this before but like when I worked for TDCJ and I was sitting across from. I sat in hundreds and hundreds of inter criminals and stuff and that was one thing that I Started seeing. I started seeing myself in these criminals, you know, and that they were no different from me. It's like I was looking at their humanity right now at this, at this point in their life, you know, and it's like, how could this person have done that?\n[20:19] Matt: Yeah.\n[20:19] Michael: You know, fill in the blank. Because like, right now I'm looking at this person and I don't feel like I don't see them capable of that. And I feel like then I saw myself in them also. And it was just like. It was kind of a scary, scary thought.\n[20:33] Matt: Yeah, scary. But it's also like the advice you will hear from a lot of older, more mature people is something like, you have to be able to see yourself as the Nazi guard at Auschwitz because you are capable of that. If you don't think you're capable of that, then you are not well developed. I'll tell you about a big important dream in my life that I had that confronted me with something like that was at some point while I was getting divorced and my life was turned upside down and a mess. And I had this dream that I lived in this big beautiful house on the edge of a cliff overlooking the ocean. Gorgeous, sort of like craft artisan made kind of cabin y kind of thing. These huge beams and dormers. And the house was built out, cantilevered over the edge of the cliff. And there was these giant beams supporting it against the vertical part of the cliff. And the house had. The beams had started to break and the house was falling and it was mostly turned over 90 degrees. So the walls were the floors and the floors were the walls now. And it was hanging on the side of the cliff and it was going to fall into the ocean. And I climbed down through one of the doors into the house and I was trying to pull out everything that was important to me. I was getting books and journals and musical instruments and throwing them up through the doors onto the next wall, you know, trying to get them out. And there was children in there, not my children, but they were playing like they thought this was so cool, super awesome that this was. The house was on its side. And I was yelling at them that they needed to get out because the house was going to fall. And I finally got them out and I got all my stuff out. And it's kind of nighttime and I'm feeling thankful that I've got my important things out. And then a shadowy figure kind of moves to the next beam and like destroys it. And the house falls a little bit more. And I'm looking at this person. And as I'm looking at them, they turn around and look at me, and it's me. And I woke up.\n[23:14] Michael: Wow.\n[23:15] Matt: And it's, like, very disturbing. Why do I have this imagery of me essentially destroying the thing that was so dear to me? Me? Yeah. Why? And I ended up writing a song. It's on my. It's out on my Spotify. It's called Tearing down the Dam. And I think it was me confronting the fact that I was complicit in what was happening in my life and that no matter what I thought or felt about what was happening, I also had to move and move, move forward, and I had to participate in the new world and new life that I was being thrust into and take authority and autonomy over what I could. And sometimes that means letting go. Sometimes that means giving up what you hold dear. That was hard to confront.\n[24:25] Michael: How long did that take you like that, to unwind for you?\n[24:32] Matt: It's been so long ago now that I can't remember. I had that dream, and then I wrote the song Tearing down the Dam. And I might not have really understood the pair of them until the song emerged, because the song was sort of a recapitulation of the dream, but with much different imagery. And as art often is, as dreams are, they come to you before you understand them. Like, you might think that a songwriter writes a song. It's not really that way. Songwriter sort of discovers a song, and you might think, you know what that song's about. I mean, I even might set out to say, I want to write a song about a broken relationship, or I want to write a song about my divorce, or I want to write a song about my kids. But you end up with something that, if it's good, is going to be teaching you for the rest of your life. I'm like, the songs that I've written that I'm proud of are that way. Like, I hear them. I can hear them years and years later. And even though I wrote them and, you know, it's like I had the idea, right? It's not the way that it ends up being, because whatever was captured in that song is much bigger than your intent, and it speaks to you.\n[26:00] Michael: That's really interesting, too. I think there's. So there's been different themes in my. Even in my thinking life. So this is maybe more conscious, but it kind of. It kind of turns an awareness to the unconscious in a sense of. You know, you and I, when we first started this podcast, we were talking about religion or politics and Then Covid happened. A bunch of George, Floyd, a bunch of crazy stuff with people and how they're acting and perceiving things. And it was really. It was like I was turning these things around in my head, and I couldn't figure out how I felt about it or why I felt the way that I bought them. And it was confusing, and I was watching other people do things that were. I could maybe justify. But then I was like, but something's off. And then. And it was interesting until you and I started really talking about these things, like, even over Covid or whatever it is, and hashing them out and speaking it out into the world, you know, I mean, to each other or even on the podcast or whatever. But it's like that. Those. Those questions and ideas started to dissipate, you know, as they started, like. It's like sort of they started to solidify into something solid that I could then actually hold on to and do something with them, you know? But I can tell they. They solidified. I just kept trying to grab them, and they were just going through my fingers, you know, it's like. And I think that's the thing we. It's like these things are turn. It's like you might be thinking on something. It's like, why do I keep thinking about this one thing? It has to be. It's tied to something, you know?\n[27:42] Matt: Yeah.\n[27:43] Michael: And I think of the story of your. The book that you're reading. And, you know, at the end, the lady says, it's like, I feel like I'm in a web. And the psychologist was like, I've been waiting for you to say that.\n[27:56] Matt: Yeah. For, like, seven years.\n[27:57] Michael: Like seven years. And it's just something that's. There's things that. A good psychologist. Will, Is waiting for you to say the thing, because if he said that at the beginning, it'd be like, oh,\n[28:10] Matt: just for reference on that story, I'm reading a book called the People of the Lie, which is written by a psychiatrist named Scott Peck. He also wrote a book called the Road Less Traveled, which is, I think, his more popular book. But in this book, he is recounting a lot of stories from his many years of being a therapist. And there's one chapter, it's called, I think, the Curious Case of the Spider Phobia. Um, and we. I won't retell the whole story, but you could go look that up if you want to read it. It's good. It's a good book,\n[28:45] Michael: but it's just. It's really interesting. Like, how sometimes long, we have to grapple with certain ideas or symbols until they manifest themselves. And when they manifest themselves, we're like, oh, it's been sitting in front of me the whole time. Like, now it make. That makes sense. And,\n[29:03] Matt: well, So we all have this experience all the time where something is obvious and yet we can't see it. And then finally we do see it, and it's. I'm not making a profound point here. It's like you and I were in the car earlier, and we were parked at a gas station, and as we were pulling out, you said, oh, look, it still says masks requested on the window. And I was staring at this window, and I could not for the life of me see that text. And I was like, where are you seeing that? And you're, like, pointing at it, and you're like, referencing in relation to other stickers that are on the window. And then finally I saw it, like 10 seconds later or whatever, and it's like literally huge lettering that says masks requested. And I'm like, why did I not see that? But it's like that all the time. It's that way with the magic eye. Pictures that you have to stare out the right way before the image, you know, reveals itself. It's like that, you know, if you have lost something, you know that it's most likely that it's obviously, like, right there on a table, clear as day, but for some reason, you just can't see it. Like, if. If that's the way that we are just sort of visually in these very simple situations, to imagine that our psychological, spiritual, emotional self is not like. Is easier to see than the keys that are on the table or the letters that are right in front of you. It's like, no, in some sense, you're obvious to yourself, but you're not obvious to yourself. You can't. You can't see what's right in front of you, what's right inside of you. How strange is that? That we don't know ourselves. We are ourselves. It's like, if I don't know who I am, who could know? And then sometimes we are obvious to other people, and it takes years and years and years for them to show us what they can see. Because so much of who we are, we don't want to see.\n[31:20] Michael: Yeah.\n[31:21] Matt: And\n[31:22] Michael: we're not ready to see. Yeah,\n[31:23] Matt: yeah. Like referencing that. That passage you just mentioned, you know when the therapist says, I've been waiting years for you to say that. I mean, mostly we need. We need to be. We need to notice what we see about ourselves. Ourselves. Because when other people tell us, we don't believe them.\n[31:40] Michael: There's also, I think, a maturing aspect in this, too. Like, you know, there's a proper time for everything and that. You know, there's. We've talked about this before. The. You know, whenever children have a rebellion against their parents, and that's kind of natural. It's good because it pushes them out into the world, you know, and. And then Sometime in their 20s, kids start to see, like, oh, wait, my parents aren't that bad. You know, they tried. And then. Then you have kids or you get married, you're like, oh, wow, this shit's tough. How did you do this? And so there's like, this. It's like someone. You can't explain that to somebody, you know. Again, it's coming back to like, yeah, man, you should have kids. It's the best thing in the world. Like, what the. You used to make it sound horrible. Yeah.\n[32:25] Matt: Yeah.\n[32:25] Michael: And it's like. It's hard to explain. You have to, like. You have to be in it and go through it. And. Yeah. There's sort of time. It\n[32:33] Matt: goes back to our conversation last week about objectivity. It's like, these things are not objective. You can't write a book that completely describes what it's like to be a parent. At some point, if you want to know what that's like, you just have to go do it. No one can tell you. Because we are embodied people. We are not. I think. We think because we live in the age of information, that truth is something like information think truth is something more like experience. And the question is experience of what you're not experiencing the information, you know?\n[33:13] Michael: Yeah.\n[33:14] Matt: Like, you can read every book you can get your hands on about, you know, trout fishing, fly fishing in Alaska. You haven't done it.\n[33:26] Michael: Yeah. Yeah. Can you say, I know how to do that? Like, do you? Do you? Yeah.\n[33:30] Matt: Yeah.\n[33:31] Michael: Until you go out and actually do it.\n[33:33] Matt: Right.\n[33:37] Michael: Yeah, there's something about that. I mean, it's. It's. It's always really helpful to listen and to read and to study things and the information that's out there, you know, as far as even, like, you know, whether it's physics or trout fishing or, you know, how to be a good husband, you know, it's good to explore those things. But, you know. Yeah. Until you. I'm starting a business. It's like, oh, cool, let me read my mba. And then, okay, I'm gonna read all these books. And it's like, until you start a business, you don't really, you really don't know what you're doing until you, you start a business and you realize you don't know what you're doing. It's like, you know, everyone has a good plan until the first fist is thrown. Punch is thrown.\n[34:25] Matt: I think Iain McGilchrist makes this point in the Master and His Emissary, but he says that all of language, every word, is a metaphor for something that you can experience with one of your senses. See, taste, smell, touch, hear. It's a. Prof. I find that point to be so profound because all of our language, well, you couldn't understand a word if it didn't reference something that you could experience.\n[34:58] Michael: Yeah. It's like, oh, man, I grasped your thought.\n[35:01] Matt: Yeah.\n[35:01] Michael: It's like, grasp. What does that mean? It's like, well, I grabbed hold of it and now I have it in my hand and I can feel it, you know?\n[35:07] Matt: Well, and you grasp thoughts because also your left brain, which is the part of your brain mostly responsible for categorizing and cataloging information, is also the same part of your brain that controls the grasping motion of your hand.\n[35:26] Michael: Totally.\n[35:27] Matt: And so that's why we say we grasp ideas and all of our words are like that, which is to say all of information is only a reference to something which can be experienced.\n[35:42] Michael: Yeah.\n[35:43] Matt: And having all the information does not substitute for the experience. And as a matter of fact, you can't even understand a lot of the information unless you have experienced it first without starting to, before starting to add descriptors and names. And\n[36:02] Michael: we see this so much, even, like, as we progress in science, we're exploring these other worlds and there might be other planets and stars and universes. And it's like we're trying to use words and explanations that we can understand here on planet Earth. Like, I don't know if I don't know how far we are in the explanation of dark matter, you know, but at some point, it was sort of like this obscure reference that we use for something that should be there. And it's probably been more fleshed out now than last time I, I looked into it. But, but it is interesting. Like, we, it's. Why, why is this ma. Why are we calling it dark matter? It's like it's, you know, it's like, it's just really fascinating to, like, how we describe things. And, and\n[36:53] Matt: because it's evil.\n[36:54] Michael: That's right. Well, it's like most things are dark or mysterious, you know, it's Unknown, and yet it's still there. It's still present.\n[37:04] Matt: It's\n[37:04] Michael: like you can't see darkness. It's absence of light, you know, so how do you see darkness?\n[37:10] Matt: Right.\n[37:11] Michael: So, yeah, I think it's interesting how much we use metaphor in science and in all aspects of our life. You know, I was just trying to think. Now that you've mentioned Iain McGilchrist, I feel like I need to go back and refresh my memory on all this stuff. It's\n[37:31] Matt: a fascinating book.\n[37:32] Michael: There's another book called Metaphors we live by and really break down a lot of these ideas that are similar to Iain McGilchrist.\n[37:42] Matt: Did he write that?\n[37:44] Michael: No, it's another group of people. I think he might have recommended it, and that's. That's how I picked it up. But, yeah, we tried. We think. We think about things as so exact, and so I'm a scientific person and,\n[37:56] Matt: yeah,\n[37:57] Michael: it's so much more ethereal than. Than we actually understand. It's like.\n[38:01] Matt: Right.\n[38:02] Michael: How we interact with the world around us, you know?\n[38:09] Matt: Yeah. We understand the world via metaphor. And we. What was I gonna say? We. I don't know what I was gonna say. We experience it by something\n[38:27] Michael: I still love. Like the. Like, when you told me that story of, like, you pulling up to the house and just a tear or whatever, you know, or two came out, and it's just. I think that's. It just made me think of, like, how much do we. Or do I shut myself off from the world? Because it's like, the more you ignore these things, it's not that they go away. You know, I think you sometimes see that in dreams or even, you know, people who are angry. And if you don't explore that anchor anger, it's not like it goes away, it just builds.\n[39:06] Matt: Yeah.\n[39:07] Michael: Same thing with, you know, if you don't grieve, if you don't, you know, if your business isn't doing good, you don't, like, like, engage with it, you know, it's not that it goes away, it just actually gets worse. And I think that's part of, like, us being able to really engage in that symbolic world as far as, like, why is it when this happens, I feel this way?\n[39:30] Matt: Yeah.\n[39:31] Michael: There's something. There's some information error that I need to know and understand or at least engage with, you know,\n[39:36] Matt: right\n[39:40] Michael: now it's got me kind of doing. Cataloging through all the things I need to sit down with. Yourself. Totally.\n[39:47] Matt: Yeah.\n[39:48] Michael: Yeah.\n[39:49] Matt: Wasn't it Carl Jung that said something like the greatest Privilege of your life is to get to know yourself. Something like that.\n[39:57] Michael: Yeah.\n[39:59] Matt: Like, I hope that by the end of my life, I will have faced as many. I want to say all, but I don't know if that's possible. As many of the parts of myself that I can hope that I will have spent time with them and faced myself.\n[40:25] Michael: This is kind of a side topic, but it does remind me of this. Been reading Ecclesiastes right now, and there's so many things that stuck out to me this time that I. I feel like, just kind of maybe brushed over. But it is better to live than to die. I was like, just, well, yeah, that's true. And then for some reason, like, I was like, this is so simple. I mean, it's just. It's unbelievably simple. But the experience of it was like. Like very meaningful. There's sort of like. I was just. I was walking to my truck and. And I was like, wow, if I was not here, I would not be experiencing this. You know, and also just thinking about all the difficulty things that, you know, whether it's business or relationships or, you know, raising kids, and it's like, wow, it's like. It's like, I get to experience this. If I was not here, I would not get to experience this. And some people might be like, oh, yeah, totally. But I don't feel like whenever people, like, brush that aside, they don't really understand what that means.\n[41:43] Matt: It's one of those things that sounds so simple and obvious as to. You kind of sound stupid when you say\n[41:50] Michael: no. I agree. Yeah.\n[41:52] Matt: You specifically sound stupid when you say no. But I. I have. I'm with you on that. There's a. It's like, such a big idea. On the contrary, it's such a big idea that you can't actually even get it into the frame of the picture. Or it's almost like it's such a bright idea that you can't look at it like the sun.\n[42:18] Michael: Well, it's like, even explaining to you. To you right now. It's like, it. It's not. It's not exactly what I was experiencing, because it does sound really simple, but there's just something about, you know. You know, it's like, wow, running a business for 18 years. It'll be 18 years September 2nd. It has been so hard.\n[42:43] Matt: Yeah.\n[42:45] Michael: And then it's also been so rewarding. And then a guy I was talking with last week, I sent him this Elon Musk snippet where it says, like, starting a business is like chewing on glass and oh shoot, what was the other part? And suffocating or something like that, you know, at the same time. At the same time. And so I sent him that because we were talking about business and stuff like that. He's like, hey, is this really true? And I was like, I was like, yeah. I mean the things that cause the most have had the most pain or the hardest or have been the most valuable things in my life, you know, as far as like. And that's another thing with, you know, as you're young and then you get married and you can, you can also look at your parents in a different way. Like, oh, this is hard. And it's also really rewarding. And so it's, you know, or having kids, like, wow, this is really difficult, but this is really rewarding. And it's like you can't, you can't understand that until you, until you interact with that. But there's something about that. When we engage the world and like really participate, there's gonna be pain. You know, it's like. And you can kind of like try to escape for a long time, but at some point you're gonna have to confront it. You know, it's like Peter Pan, you know, it's like he can live in, you know, make believe world for a long time, but he's never gonna grow up. And I think that's like. I think marriage and kids really help that process. I think it's possible to do that outside those things. But I feel like those two are very, I think they're very important catalysts for. Because like when you have kids, you start to look at the future differently. It means something different. You know, when you're responsible, when you start a business and you're responsible for other people, it means something different, you know? Yeah, I just, I think that comes to my mind is just. Is like engaging. It's like engaging the unknown and, and it's gonna, it's scary and it's hard and it's going to show you things about yourself that you don't like. And I think that's part of the unconscious aspect. And you know, it's also going to show you really beautiful things, you know, like I remember this is funny. I don't know, I probably had like, like I call them stupid tears because it's not because the tears are stupid, but because when they come out of my face it's like stupid amounts.\n[45:25] Matt: The waterworks get turned on\n[45:27] Michael: again. I cannot explain this. This was in the most dumbest place Ever. I was in Westland, and I was. So we. We did all the construction on Westland, from studs to bar to everything to Sheetrock. And the place was bare. No Sheetrock on the wall. I'm working on something and I just hear, I love you. I mean, seriously, it was the weirdest experience. I have no idea. And it was like God telling me that he loved me. I just lost it. I was just like, face tears flying out, you know? And then I remember horizontally projecting. And then I remember looking around like. Like, if someone saw this right now, but I'm still just, like, in the middle of it, you know?\n[46:13] Matt: Yeah.\n[46:14] Michael: And. And I was like, where was that? But then it's like after that whole thing subsided, it's just sort of like this peace just came on me. Just to know that I was loved and just for who I am. It's like, not because you accomplished this, not because you're. You're. You're taking this risk, and I'm really proud of you. It's. It's. It was like a love that was. It wasn't dependent on something.\n[46:42] Matt: Yeah.\n[46:42] Michael: It was like someone, like, saying, I like you. What do you like about me, dude? It's not that I like you.\n[46:48] Matt: Yeah.\n[46:49] Michael: And whenever you say you, it's not. They're not. It's. It's kind of pointing to, like, your whole you. Your whole you.\n[46:58] Matt: Yeah.\n[47:00] Michael: But again, it's. Yeah.\n[47:03] Matt: I think. I think having kids can really be helpful for you to experience the concept of unconditional love. A love that is not transactional. You know, you have a baby and you fall in love with this baby, which is strange. It's a strange experience because love is that way. Right. Like, you don't know. You don't fall in love with a romantic partner because they fit the picture of who you thought they could be. It's like, if you've ever experienced something like love at first sight, you don't know why you fall in love with this person. That's what you do. You find out. And it's like that with a baby, because why would you love this baby? And you might say, well, it's an instinct to protect. Because babies, you know, are so dependent and they'll die without protection. Bullshit.\n[48:07] Michael: Well, yes, and much more.\n[48:10] Matt: I don't know. I don't. Mike, you know, I've had four kids. I don't think I've ever thought I need to protect this baby. It's like, no, I'm going to hold this baby constantly because I'm just Obsessed with this baby. I love this baby. Baby's never done shit for me. You know, this is a one way street, lots\n[48:32] Michael: of street.\n[48:33] Matt: Ye. Protection is sort of like a side effect almost. But to love something that in a sense isn't anything yet, you know, you don't know this person, this person isn't even aware they're a person yet in a sense, in a kind of a strange way. But yeah, love, that's. It's like a magical power, you know, where does it originate and why does it pour forth?\n[49:12] Michael: Or maybe like a. Like how or even why do we fall out of love?\n[49:21] Matt: Well, I think it has something to do with what we've been talking about in this conversation, which is there's so much. I mean, love is like a light. Love shines. And when someone loves you, they are going to show you parts of yourself that you have not seen yet. And you're not going to like a lot of that. And so you might resist.\n[49:46] Michael: Oh, interesting.\n[49:47] Matt: You might put up a wall. And in a sense you are protecting yourself from love. And I don't know that you necessarily fall out of love. I think you just learn how to protect yourself from it.\n[49:59] Michael: Oh wow, that's interesting.\n[50:04] Matt: And that's something I hope that. I would hope for all of us that we learn how to not do that, how to not protect ourselves from. From love.\n[50:23] Michael: For some reason, the way that you said that, it makes a lot of sense, but I feel like I need to unpacked more. It's like, why would we even want to protect ourselves from love? You know, like it almost sounds stupid or ignorant, you know, like, oh, that's dumb. Like why would you do that? Like, to be loved, to be known. It's like is just seems like we do that out of shame or guilt or unworthiness.\n[50:57] Matt: Here's C.S. Lewis's response to that question.\n[51:00] Michael: All right, Mr. Lewis.\n[51:01] Matt: To love at all is to be vulnerable. Love anything and your heart will be wrung and possibly broken. If you want to make sure of keeping it intact, you must give it to no one, not even an animal. Wrap it carefully round with hobbies and little luxuries. Avoid all entanglements. Lock it up. Safe, motionless, airless. It will change. It will not be broken. It will become unbreakable, impenetrable, irredeemable. The alternative to love is death.\n[51:40] Michael: Living death.\n[51:42] Matt: Yeah. And to protect yourself is in a sense to engineer your death. Our hearts are meant to. Are meant for something. And when we protect them, we prevent them from doing what they're meant to do.\n[52:06] Michael: I wonder if that's kind of in the same vein as when people say, like, why would I bring a child into this world? That's like, this is it. Is it about the child or is about them? Like. Like, that might break me, but they're not really recognizing. I think it's more metaphorical in that it's not this time. Like, why would I bring a child into this world at this time? It's like, this is probably the best time in all of human exist that it would be the best time to bring a child into the world, you know, as far as food supply, all the. All of the tangibles, you know. But I feel like that might be more metaphors or something deeper, you know,\n[52:49] Matt: I think the kind of person who says, I, I don't want to bring a child into a world like this has not. Would not pass the Nazi guard test. Meaning that they see evil as something which is outside of themselves. It's with those other people, and that's why the world's so bad. And I wouldn't want to inflict their evil onto an innocent baby. And really they're seeing the whole picture wrong. Because evil, all of it exists, as Solzhenitsyn says, in the heart of every man. The line between good and evil is drawn down the heart of every man. We all have it. And in a sense, part of our redemption is to bring children into the world. In part because they go do things we can't do, they go farther into the future than we could go, but also because they show us who we are. I mean, if your romantic partner and their love for you shines a light on parts of you that you didn't see before, your kids are going to do that tenfold and way more annoyingly. You know, you're going to be pushed up to the edge of every part of you, which is to stay stretched and expanded and made to be more. And it's painful. It's painful to be stretched and expanded. So I think that the person who says, I wouldn't want to bring children into a world like this is trying to pretend that they are not complicit in the world, that the world is something that is happening to them and they would like to remove themselves from that equation and not be bothered. Thank you very much.\n[54:48] Michael: I don't know if this is exactly, but I would rather be an NPC and not participate in the future of this world.\n[54:57] Matt: I think it's just a way to. It's almost like a. It's like a Burn on other people. Well, I would have kids, except the Republicans. Like, what? I would have kids except for climate change, you know, And I drive an Ev, so it's not my fault that climate is changing, you know, But y' all are preventing me from having kids. In an ethical. In an ethical way.\n[55:23] Michael: Yeah.\n[55:23] Matt: It's like. No, I think that you're just. You're just trying to scapegoat your own existential crisis onto someone else.\n[55:34] Michael: Dude. This, like, makes me think of, like, the whole Peterson talking about the Pieta, you know, it's like part of, like, bringing children into the world is like, you are somewhat sacrificing them to the world, and I think that's scary. And so you can almost understand why people would not want to have kids, because you have to. When you bring a child into the world, it's like, you have to let them go.\n[55:59] Matt: Yeah.\n[56:01] Michael: And. And you see this in a lot. I mean, it's starting in the 90s with helicopter parenting and then just over protection and not wanting safe environments, all this stuff for kids, you know, it's like. It's like we're trying to protect our kids rather than release them into the world. Peterson makes this point that in the Pieta, that's one of the hardest things for a mother is to something that has come from her womb is to give that thing to the world.\n[56:33] Matt: But she is charged with protecting and keeping alive for so many years, and then to give it to the world to be broken and beaten and possibly murdered. It's hard. You and I are both at a stage of our life where we're having to let go of children, and it is hard. It's really hard.\n[56:54] Michael: Especially, like, you know, we've gone through a lot of this stuff, but they have to experience it for themselves. We can't protect them from that. We can be there for them, but you cannot protect them from it.\n[57:05] Matt: Well, to protect them from it is to steal from them. It's to steal their.\n[57:09] Michael: Yeah,\n[57:09] Matt: their experiences.\n[57:13] Michael: Yeah. Like, stay within my walls, Buddha, you know, and don't experience death or the world outside. And that one. And then one day, Buddha went outside the world and outside the gates of his. Well, he was in Buddha at the time. It was Siddhartha, and he saw death and not young people. And it was like, what is this? What have you kept from me? Like, I've been living a lie. And I think that's something that we do as parents. If we don't give our kids to the world, they end up living a lie. And we perpetuate that lie.\n[57:52] Matt: And I think.\n[57:53] Michael: And that's hard for parents.\n[58:03] Matt: Yeah. We all want to know what's outside. And it's a, it's a perverse. Thing to keep the wool pulled over someone's eyes, to keep them from pursuing that question, what's outside?\n[58:28] Michael: Or even how. How heartbreak can feel so good. You know, you get your heart broken and it hurts. Yeah. There's something in it that after, after a time, it's like you, you grow. Like something comes from those ashes of a heartbreak, you know, it's like maybe there's aspects of. You see how you were complicit in that heartbreak, you know, or maybe you saw how you were taken advantage of and you just didn't see it, and, and you mature and grow, you know, and. But that only comes through pain and suffering.\n[59:08] Matt: Well, I wonder if it's true that pain is the only kind of information.\n[59:13] Michael: I didn't think so.\n[59:16] Matt: If you're going to learn anything at all, it's going to hurt.\n[59:21] Michael: I don't, I, I, Yeah, I don't see any other way around it, honestly.\n[59:26] Matt: Yeah.\n[59:26] Michael: And it's, and it's kind of right for a parent to. I think that should be because I think it's more of the willingness to let your kids go. Because I think it's perfectly natural for parents to want to protect their kids.\n[59:39] Matt: Yeah, totally. It's kind of a wonder that we've made it this far as a species, as we have. Most of us tend to get it right without ever thinking too much about it, which is maybe more evidence that you have a lot more going on in your thoughts than you give yourself credit for.\n[60:05] Michael: Yeah. Also, I mean, you think about that too. Like, up until the present day, there were definitely more structures, and obviously those structures corrupted over time, and then they crumbled and then were rebuilt and stuff. But if you just look at the trajectory over time and how these structures are built to have a healthy and good society, and then you see the corruption of those things, and then, then those, then they get rebuilt into those and maybe improved on. You know, I think that's where, you know, even monogamy and, and children and a husband and wife raising kids is kind of optimal. You know, we've kind of like, I think we've burned down these structures and built them back up enough times to kind of have run the experiment enough to kind of see how what's optimal for us. And I think that's the, like, it is good. Like, I mean, again, you read the Bible like, it's like it's not good for man to be alone. Like, there's something just true about that. It's not good for man to be alone. And, you know, for man and woman to be alone. There's something that's healthy and good about two people coming together and creating life together and then. Then sort of fostering that life into the future. And then the. Their. Their kids, offspring, you know.\n[61:40] Matt: Yeah.\n[61:41] Michael: There's something just fundamentally valuable in that. That's. That's worth. That gives the structure for a prosperous society. You know, like a prosperous society. It's not a bunch of people out for themselves and having a good time. Like, that's sort of like Pinocchio's like the Lost Boys or. I think it's Lost Boys. They go the. The circus. You know, it's like. It's just mayhem and heathenism. I\n[62:09] Matt: think Lost Boys is the Peter Pan.\n[62:11] Michael: Sorry,\n[62:12] Matt: I can't remember what the. The Pinocchio version. Pinocchio\n[62:14] Michael: version.\n[62:15] Matt: They go to the carnival or whatever.\n[62:18] Michael: It just ends up in debauchery and, And. And a crumbling, you know, of society. And we've seen that over and over again, whether it's in religions or states.\n[62:31] Matt: Maybe to the extent that our species works, it is the greatest act of altruism of all time because you. Those of us that push the species forward, end up giving all of ourselves to a future that we cannot see and will not experience.\n[62:57] Michael: Oh, interesting.\n[62:59] Matt: Like, I've having kids, especially young kids, especially multiple young kids at a time, at the same time, it will suck you of everything that you have. Like, it does feel like I'm just. Literally, they just plug in a hose to you and live off your life force until you just go bone dry and die, you know,\n[63:28] Michael: and why would I have kids?\n[63:30] Matt: Because\n[63:31] Michael: I know exactly.\n[63:32] Matt: You know, it's the greatest thing and the hardest thing. Maybe you don't get the greatest thing without it being the hardest thing.\n[63:40] Michael: No.\n[63:40] Matt: You know, maybe you can't even see the greatest thing without it being the hardest thing, because the only way you can see anything with. Is with some amount of pain. But you really do transfer all of your energy into the. Into the future if you're doing it right.\n[63:58] Michael: Yeah. Let's say, like there's. There's other times where, you know, I\n[64:01] Matt: mean, certainly people that don't do it right and their kids are like, maybe they end up saying something like, why would I want to bring kids into a world like this? Maybe that's another reason you say that, because you know, my parents didn't give me any energy. They wouldn't let me suck their life energy\n[64:16] Michael: or even worse, you know, they\n[64:18] Matt: stole mine.\n[64:19] Michael: Stole? Yeah, stole from their kids. Whether emotionally like a parent who. Who entraps their kids and their own emotional.\n[64:28] Matt: Yeah.\n[64:29] Michael: You know, negligence, you know, or even physical too. I mean there's. But even that's a testimony to like you're doing it wrong. Like you're extracting energy from your kids and you should be\n[64:44] Matt: the other way around. Yeah. Well, at least at the beginning.\n[64:49] Michael: Yeah.\n[64:50] Matt: It switches towards the end, I suppose.\n[64:52] Michael: Totally. For.\n[64:56] Matt: Yeah. All right, let's. Let's leave it there.\n[64:58] Michael: All right, cool. All right. We'll love you guys. Love\n[65:01] Matt: you out there. Cheers. Thanks for coming to the shores and we'll see you next time. Oh yeah, that's",
+    "updatedAt": "2026-12-15T16:12:18.905Z",
+    "chapters": [
+      {
+        "timestamp": "00:00",
+        "title": "Opening Sovereign Goods and Medici at H-E-B"
+      },
+      {
+        "timestamp": "01:45",
+        "title": "Dreams or Violence"
+      },
+      {
+        "timestamp": "02:00",
+        "title": "Dreamlike Thinking and Rothko at the Met"
+      },
+      {
+        "timestamp": "11:15",
+        "title": "Symbols Shared and Personal"
+      },
+      {
+        "timestamp": "14:00",
+        "title": "Art Journaling and Not Knowing Ourselves"
+      },
+      {
+        "timestamp": "18:00",
+        "title": "The Shadow and Seeing Ourselves in Others"
+      },
+      {
+        "timestamp": "20:30",
+        "title": "The Dream of the House on the Cliff"
+      },
+      {
+        "timestamp": "23:15",
+        "title": "Tearing Down the Dam"
+      },
+      {
+        "timestamp": "26:00",
+        "title": "People of the Lie and Seeing What Is Obvious"
+      },
+      {
+        "timestamp": "32:30",
+        "title": "Experience Over Information"
+      },
+      {
+        "timestamp": "34:15",
+        "title": "Metaphor Language and Dark Matter"
+      },
+      {
+        "timestamp": "38:15",
+        "title": "Engaging What We Ignore and Ecclesiastes"
+      },
+      {
+        "timestamp": "42:15",
+        "title": "Business Pain Love and Being Loved"
+      },
+      {
+        "timestamp": "47:00",
+        "title": "Unconditional Love and C.S. Lewis"
+      },
+      {
+        "timestamp": "52:00",
+        "title": "Children Letting Go and Pain as Information"
+      }
+    ]
   },
   {
     "number": 205,
@@ -3125,12 +3516,374 @@
     "appleUrl": "https://podcasts.apple.com/us/podcast/ep-205-platos-postmodern-cave-shadows/id1438899219?i=1000666188668",
     "spotifyUrl": "https://open.spotify.com/episode/1jCTNavwr7ZTT6zTSHjfUi",
     "fullDescription": "We discuss the allegory of Plato’s Cave, and how the information age has personalized each of our shadows on the wall.\n\nConversation inspired by this Darkhorse episode: https://open.spotify.com/episode/2nt1OerbCQSMws8NW8Zr4H?si=01c94c3b6a0f4fec\n\nAll Matt’s Links - https://solo.to/mattmccloskey\nAll Michael’s Links - https://solo.to/michaelvaclav",
-    "keyQuotes": [],
-    "resources": [],
-    "factChecks": [],
-    "futureThreads": [],
-    "transcript": null,
-    "updatedAt": "2026-10-30T14:44:32.947Z"
+    "keyQuotes": [
+      {
+        "text": "Now we are all alone in Plato's Cave, and we each have our own version of the shadows projected on the wall.",
+        "speaker": "Matt",
+        "timestamp": "2:48"
+      },
+      {
+        "text": "I've been playing with the idea that we live in a post truth society, which I think is exactly what you're describing.",
+        "speaker": "Matt",
+        "timestamp": "5:28"
+      },
+      {
+        "text": "I like to think that when I approach a conversation, I do it in good faith.",
+        "speaker": "Michael",
+        "timestamp": "7:24"
+      },
+      {
+        "text": "maybe that's why they pushed lockdown so hard in Covid because we would have made a lot more sense of things if we could get together and talk about it",
+        "speaker": "Matt",
+        "timestamp": "9:00"
+      },
+      {
+        "text": "Maybe that's what discourse being online, whether it's via social media or even working remotely through zoom calls, why that's what that does is it makes you talk to an idea rather than a person.",
+        "speaker": "Matt",
+        "timestamp": "13:42"
+      },
+      {
+        "text": "I think Elon Musk said that he feels like remote work is immoral.",
+        "speaker": "Matt",
+        "timestamp": "15:24"
+      },
+      {
+        "text": "you don't own anything you can't protect and you don't know anything that you haven't spent time with.",
+        "speaker": "Matt",
+        "timestamp": "15:33"
+      },
+      {
+        "text": "so much of the news we consume is not even the shadows on the wall. It's the inter. Someone else's interpretation of the shadows on the wall",
+        "speaker": "Matt",
+        "timestamp": "26:03"
+      },
+      {
+        "text": "look, it's a bear. I'm like, I don't. I see a lizard.",
+        "speaker": "Michael",
+        "timestamp": "26:17"
+      },
+      {
+        "text": "Michelle Obama said Kamala Harris is the most qualified presidential candidate in history.",
+        "speaker": "Matt",
+        "timestamp": "31:28"
+      },
+      {
+        "text": "They shoved Joe Biden out of his candidacy and installed Kamala.",
+        "speaker": "Matt",
+        "timestamp": "37:00"
+      },
+      {
+        "text": "I think they pick the candidate that they can control.",
+        "speaker": "Matt",
+        "timestamp": "37:55"
+      },
+      {
+        "text": "And her answer was, basically, she said, return on Investment, like, seven times.",
+        "speaker": "Matt",
+        "timestamp": "41:10"
+      },
+      {
+        "text": "We aren't leading. We don't have leaders.",
+        "speaker": "Matt",
+        "timestamp": "46:03"
+      },
+      {
+        "text": "So it seems to me the machine that can scream about democracy and yet be anti democratic at every move, that that machine is allowed to operate and cheered on by millions of people. That concerns me.",
+        "speaker": "Matt",
+        "timestamp": "53:07"
+      },
+      {
+        "text": "a presidential election is a person doing a job interview with the American people. We are hiring.",
+        "speaker": "Matt",
+        "timestamp": "60:41"
+      },
+      {
+        "text": "And who said democracy is the worst form of government other than every other form of government?",
+        "speaker": "Matt",
+        "timestamp": "67:27"
+      },
+      {
+        "text": "we do need to have, start coming together and agreeing on not only what has happened, but where we are right now.",
+        "speaker": "Michael",
+        "timestamp": "70:04"
+      }
+    ],
+    "resources": [
+      {
+        "title": "Ep 204: Dreams are like a Rothko",
+        "description": "The previous episode, which Matt refers back to as last week's conversation.",
+        "url": "https://shoresofignorance.com/episodes/204/"
+      },
+      {
+        "title": "Ep 206: History's most qualified candidate",
+        "description": "The next episode, which returns to the claim that Kamala Harris is the most qualified candidate in history.",
+        "url": "https://shoresofignorance.com/episodes/206/"
+      },
+      {
+        "title": "Allegory of the cave",
+        "description": "Plato's thought experiment in the Republic that frames the whole conversation.",
+        "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave"
+      },
+      {
+        "title": "DarkHorse podcast",
+        "description": "The Bret Weinstein and Chris Martenson conversation that inspired the episode, linked in the episode description.",
+        "url": "https://open.spotify.com/episode/2nt1OerbCQSMws8NW8Zr4H"
+      },
+      {
+        "title": "Attempted assassination of Donald Trump in Pennsylvania",
+        "description": "The July 13, 2024 shooting Matt and Michael say has dropped out of the news.",
+        "url": "https://en.wikipedia.org/wiki/Attempted_assassination_of_Donald_Trump_in_Pennsylvania"
+      },
+      {
+        "title": "Iain McGilchrist",
+        "description": "The psychiatrist Matt credits for the idea that all language is metaphorical.",
+        "url": "https://en.wikipedia.org/wiki/Iain_McGilchrist"
+      },
+      {
+        "title": "Silo (TV series)",
+        "description": "The Apple TV+ series Matt compares to a political headspace where questioning the approved story is punished.",
+        "url": "https://en.wikipedia.org/wiki/Silo_(TV_series)"
+      },
+      {
+        "title": "2024 Democratic National Convention",
+        "description": "The convention where Michelle Obama called Kamala Harris the most qualified candidate and the crowd chanted thank you, Joe.",
+        "url": "https://en.wikipedia.org/wiki/2024_Democratic_National_Convention"
+      },
+      {
+        "title": "Withdrawal of Joe Biden from the 2024 presidential election",
+        "description": "Biden ending his campaign on July 21, 2024 and endorsing Kamala Harris.",
+        "url": "https://en.wikipedia.org/wiki/Withdrawal_of_Joe_Biden_from_the_2024_United_States_presidential_election"
+      },
+      {
+        "title": "Spasmodic dysphonia",
+        "description": "The voice condition Matt names when Michael mentions RFK Jr. being hard to listen to.",
+        "url": "https://en.wikipedia.org/wiki/Spasmodic_dysphonia"
+      },
+      {
+        "title": "All-In podcast",
+        "description": "The podcast where Trump was interviewed, which Michael says changed Jason Calacanis's attitude toward him.",
+        "url": "https://en.wikipedia.org/wiki/All-In_(podcast)"
+      },
+      {
+        "title": "National Association of Black Journalists",
+        "description": "The group whose July 2024 convention Trump spoke at, which Matt tries to name near the end.",
+        "url": "https://en.wikipedia.org/wiki/National_Association_of_Black_Journalists"
+      },
+      {
+        "title": "Robert F. Kennedy Jr. 2024 presidential campaign",
+        "description": "RFK Jr.'s independent campaign, which Michael says Democrats spent heavily to keep off state ballots.",
+        "url": "https://en.wikipedia.org/wiki/Robert_F._Kennedy_Jr._2024_presidential_campaign"
+      }
+    ],
+    "factChecks": [
+      {
+        "claim": "I think it's in his book Republic",
+        "status": "Verified",
+        "explanation": "The allegory of the cave appears in Book VII of Plato's Republic."
+      },
+      {
+        "claim": "in between the fire and their backs is somebody making shapes that are projecting shadows",
+        "status": "Verified",
+        "explanation": "In Plato's account the prisoners face the wall, with a fire behind them and people carrying objects along a raised path, so the shadows fall on the wall in front of the prisoners."
+      },
+      {
+        "claim": "the attempted assassination attempt on Donald Trump... Has it been a month? Over a month since it happened?",
+        "status": "Verified",
+        "explanation": "Trump was shot at a rally in Butler, Pennsylvania on July 13, 2024. This episode was published on August 22, 2024, about six weeks later."
+      },
+      {
+        "claim": "I think Elon Musk said that he feels like remote work is immoral.",
+        "status": "Verified",
+        "explanation": "In a May 2023 CNBC interview, Musk said remote work by the laptop class is a moral issue and that it is morally wrong for office workers to stay home while others cannot."
+      },
+      {
+        "claim": "there's a case in Florida where all these ballot places didn't get enough ballot paper... I think it was Florida, but he just got brought up on charges",
+        "status": "Incorrect",
+        "explanation": "This was Harris County, Texas, not Florida. In the November 2022 election some Harris County polling places ran out of ballot paper, and on August 13, 2024 the county employee in charge of giving out the paper, Darryl Blackburn, was charged with six felonies tied to an undisclosed second job."
+      },
+      {
+        "claim": "McGilchrist said that all language is metaphorical",
+        "status": "Verified",
+        "explanation": "In The Master and His Emissary, Iain McGilchrist argues that language and concepts are grounded in metaphor."
+      },
+      {
+        "claim": "everyone watched him last night at the DNC",
+        "status": "Verified",
+        "explanation": "Joe Biden spoke at the Democratic National Convention on Monday, August 19, 2024, the night before this episode was published."
+      },
+      {
+        "claim": "Michelle Obama said Kamala Harris is the most qualified presidential candidate in history",
+        "status": "Needs Context",
+        "explanation": "In her August 20, 2024 DNC speech, Michelle Obama said there is no one more qualified than Kamala Harris to be president and called her one of the most qualified people ever to seek the office. Calling her the most qualified in history is a fair paraphrase."
+      },
+      {
+        "claim": "like, he was told to step aside for Hillary Clinton. And it, you know, the candidates, the primaries have been a joke",
+        "status": "Verified",
+        "explanation": "Matt corrects himself that the Bernie Sanders dispute was in 2016. Leaked DNC emails that year showed party staff favoring Hillary Clinton."
+      },
+      {
+        "claim": "the man has been on vacation, statistically 40% of his presidency",
+        "status": "Incorrect",
+        "explanation": "The 40% figure came from a Republican National Committee count that treated partial days away from the White House as full vacation days. Counts of Biden's full days in vacation settings come to roughly 8% to 13% of his presidency."
+      },
+      {
+        "claim": "Spasmatic dysphonia, I think it's called. Apparently, Scott Adams had that and he got it fixed.",
+        "status": "Verified",
+        "explanation": "RFK Jr. has spasmodic dysphonia. Scott Adams had the same condition and said a surgery in Japan in 2008 restored his voice, though it became strained again years later."
+      },
+      {
+        "claim": "when I was on the all in podcast, is Jason Calacanis",
+        "status": "Verified",
+        "explanation": "Trump appeared on the All-In podcast in June 2024, and co-host Jason Calacanis later spoke more favorably about him."
+      },
+      {
+        "claim": "Trump says he'll get into the bottom of some things, but then again, he said he was going to declassify the JFK assassination files, and he didn't do that.",
+        "status": "Needs Context",
+        "explanation": "Trump ordered the JFK records released in 2017, and most were made public, but at the urging of agencies he allowed thousands of records to stay withheld or redacted. So he released many of the files but not all of them."
+      },
+      {
+        "claim": "I think he said he was going to pardon Julian Assange and didn't do that.",
+        "status": "Verified",
+        "explanation": "Trump left office in January 2021 without pardoning Assange. Assange was freed in June 2024 under a plea deal with the Justice Department."
+      },
+      {
+        "claim": "the income tax, which was established only in the early 1900s, was only supposed to be for the top 1% of earners.",
+        "status": "Verified",
+        "explanation": "The federal income tax began in 1913 after the 16th Amendment. Its top rate applied only to very high incomes, and only a small share of Americans, roughly 1% to 2%, paid it at first."
+      },
+      {
+        "claim": "Donald Trump is going to speak at the bn B A N F or B and A B A N, A J Bureau of African American National Journalists or something like that. Um, Kamala was invited to. She declined.",
+        "status": "Verified",
+        "explanation": "Matt is reaching for the National Association of Black Journalists. Trump spoke at its convention in Chicago on July 31, 2024, and Kamala Harris did not attend."
+      },
+      {
+        "claim": "Kamala Harris... she's done no interviews since her time that she's announced her presidency.",
+        "status": "Needs Context",
+        "explanation": "After becoming the likely nominee in late July 2024, Harris did not give a formal sit down interview for weeks. Her first was with CNN on August 29, 2024, a week after this episode was published."
+      }
+    ],
+    "futureThreads": [
+      {
+        "title": "Plato's Cave and Personalized Shadows",
+        "body": "Matt on the cave allegory (0:47), each person alone with their own shadows (2:48) and Michael on experiences of the world being very different (4:31)."
+      },
+      {
+        "title": "Post Truth and the Venn Diagram",
+        "body": "Michael on details being pointless without a shared vision (4:53), Matt on a post truth society (5:28) and the circles of reality breaking apart (5:28)."
+      },
+      {
+        "title": "In Person Conversation and Good Faith",
+        "body": "Michael on good faith dialogue (7:24), Matt on lockdowns (9:00), body language (9:44) and the threat of violence (10:56)."
+      },
+      {
+        "title": "Remote Work and Showing Up",
+        "body": "The CEO talking about startups (14:07), Musk on remote work (15:24), Matt on the moral obligation to show up (15:33) and Michael on the roasting facility (18:31)."
+      },
+      {
+        "title": "Metaphor and Therapy",
+        "body": "Matt on language being metaphorical (20:49), in person versus Zoom therapy (20:49) and Michael on unfamiliar spaces (24:26)."
+      },
+      {
+        "title": "Interpreting Other People's Shadows",
+        "body": "Michael on relying on others to interpret the shadows (25:49), Matt on being four levels removed (26:03) and COVID narratives (26:17)."
+      },
+      {
+        "title": "Unreconciled Stories",
+        "body": "The assassination attempt (27:16), John Cullen and Chris Martenson (27:35), COVID response measures (29:27) and Michael on never getting out of the cave (30:07)."
+      },
+      {
+        "title": "The Conventions and the Silo",
+        "body": "Biden at the DNC (30:21), the most qualified claim (31:28), post truth cheering (32:31) and the Silo comparison (33:58)."
+      },
+      {
+        "title": "The Democratic Party and Democracy",
+        "body": "RFK off the ballot (35:28), lecturing on democracy (36:31), Biden pushed out (37:00) and picking the candidate they can control (37:55)."
+      },
+      {
+        "title": "Biden's Letter and Harris's Interviews",
+        "body": "Pelosi on the letter (39:21), thank you Joe (39:39), no interviews (40:31) and return on investment (41:10)."
+      },
+      {
+        "title": "Leadership and Candidates",
+        "body": "The CEO analogy (42:44), leaders pointing the way (46:03), RFK and Trump on podcasts (47:19) and thoroughness (48:26)."
+      },
+      {
+        "title": "The Machine and Unanswered Questions",
+        "body": "The Harris Walz ticket (52:50), the machine that inverts truth (53:07), Vance and Trump (55:23) and questions about COVID, Biden and Epstein (56:04)."
+      },
+      {
+        "title": "The Election as a Job Interview",
+        "body": "Resetting to 1993 (58:06), fairy tale land (58:29), the job interview (60:41) and hiring questions (62:14)."
+      },
+      {
+        "title": "Shared Vision and Democracy",
+        "body": "Back to Plato's Cave (64:38), one issue voters (65:18), distributed decision making (66:21) and center left and center right (68:26)."
+      }
+    ],
+    "transcript": "[0:20] Michael: you know, the shores usually don't have any technology on them. It's just you and nature.\n[0:25] Matt: Maybe it got sand in it from the shores.\n[0:28] Michael: There you go.\n[0:28] Matt: Hey, all right. Hey,\n[0:30] Michael: welcome.\n[0:31] Matt: Cheers.\n[0:31] Michael: To\n[0:32] Matt: the shore.\n[0:32] Michael: To the shores.\n[0:36] Matt: Happy episode 205.\n[0:38] Michael: 205. Excellent,\n[0:41] Matt: excellent, excellent. Where shall we begin?\n[0:45] Michael: He talked about the Plato's Cave.\n[0:47] Matt: Yeah, I was really. Inspired, I guess is the right word, by a conversation between Bret Weinstein and Chris Martenson. And they referenced the allegory of Plato's Cave, in which Plato proposes a thought experiment. I think it's in his book Republic, where he imagines several people prisoners in a cave, and they're facing a cave wall and there's a fire behind them, and in between the fire and their backs is somebody making shapes that are projecting shadows up on the wall. The people aren't aware of the person behind them making the shapes, and over time, they just come to accept the shadows cast on the wall as real as reality and don't understand that the reality is really behind them and what they're seeing is only a projection of it. And I think he uses that thought experiment to describe. Well, that's actually how we perceive the world. We perceive the world with our senses, but there are more things than our senses can apprehend. So Chris Martenson and Bret Weinstein were discussing, mostly at length, both the peril that the west is in. And then they talk a lot about the attempted assassination attempt on Donald Trump. Trump, which Chris Martenson has been investigating fairly rigorously for the last. Has it been a month? Over a month since it happened? Which is pretty crazy because it feels like that's totally old news. But we had a president get shot in the head. How is this old news? I guess if it was anybody other than Donald Trump, it wouldn't be.\n[2:46] Michael: Yeah, totally.\n[2:48] Matt: But they made the point that the problem now gets one thing. When you're one of several people in the cave and you've come to believe that the shadows are reality, at least you have a shared reality with the other people who see the same thing you do to a large extent. Now we are all alone in Plato's Cave, and we each have our own version of the shadows projected on the wall. The shadows projected on the wall are tailored to each and every one of us, and only we see them. And that paints a much bleaker picture. But I thought it was a really beautiful way essentially to describe the bubbles that we're all in due to the algorithms on social media at one level and the biased news sources and mainstream media on another level. And I think it just really spoke eloquently to the. Almost the despair I feel at this feeling that I don't know where to look for the truth. Everything seems to be lying to me. And to the extent that things make sense to me, I can't really get other people to see it that way. And I think this sort of helped me see. Well, right. Because they have their own set their own personalized shadows that they're looking at. You know, I've come to accept the fact that I am looking at shadows to a large extent, but they are indicative of something real and I'm trying to work it out. But not having shared reality with other people is a really big problem.\n[4:31] Michael: Or you'd even just anticipate that some of those would overlap at least a little bit. And it seems like you're. If I'm finding finding more and more is a lot of that is not true as much. You know, it's like your experience of the world and my experience of the world are. Are very different.\n[4:52] Matt: Yeah.\n[4:53] Michael: But we do have a certain shared ethos or idea of what the world consists of or our purpose here or something like that. Although maybe some details are a little bit different, you know, but it seems like even that's changing, like we don't have a shared common vision. So the details are almost irrelevant. You know, where it's like where you have a. If you have a shared common vision, then you can actually get into the details of something.\n[5:21] Matt: Right.\n[5:22] Michael: Details are just pointless because you don't share the same. Look,\n[5:28] Matt: I've been playing and I've mentioned a couple times on the podcast, I'd like to try to spend some time working this out, but I've been playing with the idea that we live in a post truth society, which I think is exactly what you're describing. The details don't matter if you can't find some amount of overlap to begin with, which basically makes all facts irrelevant because your narratives have diverged so much that there is no commonality to speak of. I remember feeling, feeling this maybe for the first time, this existential problem in my life when my marriage ended. And it felt to me like Kamala Harris's favorite diagram, the Venn diagram, you know, when I was married, I feel like my circle of reality and her circle of reality mostly were aligned. At least that's the way that I behaved. And as we Moved apart. I saw those circles start to move apart. And then I remember a very specific point in time in which, you know, the edges of the two get closer and closer and that middle area gets smaller and smaller and then the edges are touching each other and then they break. And I remember thinking at that time, it is not possible to communicate anymore. It's like it's as if we speak two different languages and we're trying to talk on the phone without, you know, any physical cues to sort of point and gesture. What you mean? I'm just hearing things, you know, sounds that I don't understand. And it seems to be that way at such a large scale now with so many people that, that it's disheartening. I mean,\n[7:24] Michael: Well, I think it's like it could be disheartening in some regard, but then I also am finding like one on one with people or just a couple people. And talking about stuff is a lot more, is a lot easier because you can have a back and forth. And I like to think that when I approach a conversation, I do it in good faith. And so I know, at least from my end, I'm. That's what I'm attempting. So, so I'm really curious, like, why. Why did you come to that conclusion? And I feel like whenever. And then I put my opinion out there and then they might counter it or disagree with it and then I'll ask them why. But there's a good faith thing. It's not. You're just wrong because you're wrong. Or very rarely in a one on one, are you gonna get someone like, oh, you're a bigot or you're this. They just start name calling, right? Like out of the blue, you're like, where did you get that in this conversation? Like, we haven't gotten anywhere. And that much less that you would end that I'm a bigot. Like, you know, it's like maybe I am, I don't know. But as far as our dialogue so far, it's like you're projecting something onto me that has nothing to do with what we've just talked about in this conversation. So I feel like that's. That that happens more rare in one on one or conversations than do in larger groups because it's easier to hide and to. And to sort of obfuscate the real thing that you're talking about or discussing. You know,\n[9:00] Matt: maybe that's why it's so important that you get together with your friends in person. And maybe that's why they pushed lockdown so hard in Covid because we would have made a lot more sense of things if we could get together and talk about it rather than just, you know, do sort of like gotcha responses on social media.\n[9:22] Michael: Yeah. Or even just the talking over zoom is not the same as being in person, you know.\n[9:27] Matt: Oh, totally.\n[9:28] Michael: It's. It's such a. There's so much more. So much more. You can kind of feedback and. And something about the presence of somebody in their room with you.\n[9:39] Matt: Yeah.\n[9:39] Michael: That you're not. You don't have the same brazenness that you might have.\n[9:44] Matt: Yeah. Well, you can read their body language in a way that you can't over a zoom call. And if you say something that disturbs somebody else or upsets them or makes them uncomfortable, you can feel that in person and you feel the negative response to you, whereas you don't necessarily over a computer screen. I think one of the wonderful things about human to human communication is there's so much more being communicated than the words that are being said. And when you say something to somebody in person, you kind of have the consequence of experiencing their response regardless of what they say. And sometimes that's a really good thing. You know, you might even describe it as like chemistry, but sometimes it's sort of a consequence of. Of like a negative kind of consequence. Like, I'm going to have to with withstand the fact that I made you upset or that I made you uncomfortable, and I'm gonna have to deal with how I feel about that. And you're kind of divorced from that when you're separated physically.\n[10:56] Michael: Yeah. In. In the extreme sense, it's like the, the threat of violence too. You know, it's like if you're gonna sit there and hurl insults\n[11:02] Matt: at me,\n[11:03] Michael: you know, it's like there could be actual physical repercussions from that. And that's something that. Or, or at least the threat of. You know, I just remember like in, you know, middle school and high school, whenever somebody would disagree and they get up inside their faces like, oh, yeah, you go first, you throw first. Right. It's like. Right. But there's that tension there. And then it gets. And it's like you kind of have to. It's either you escalate it or you de escalate or somebody else steps in to de escalate and, and there's something in that problem solving that you can't do when you're. When you're separated by a screen. You know, there's no. You can just either turn off the screen or, you know, there's no, like, way that you can kind of bring restitution between the two parties or some sort of semblance of peace, you know?\n[11:50] Matt: Yeah.\n[11:51] Michael: So, yeah, it seems like a lot of things come. Come ultimately down to the. To the threat of violence in some. Some form or sense, you know, but that we actually have words and communication that we can. That's why I think what you brought up was why it's so important that we do share some sort of common framework so that we can use words to navigate this world, you know, because if not, then that's kind of where things tend to, is more physical aspects. I mean, you see this too. It's like the, you know, whether you're talking about the, the antifa riots and stuff like that, you know, you know, they don't feel like they're being heard, and so they're creating destruction. And then you're like, okay, what are they saying? And then when you can't understand what they're saying or what they want, then you're like, okay, well, what is. What is this? Is this destruction for destruction's sake? You know, and you're claiming people aren't hearing you, you know, and that's why you're angry or something, but it doesn't match up with what you're doing. It's like, well, you're not really communicating. First of all, you're hiding your face. So I can't have. We can't have a real intimate conversation here. Like, I'm talking to a. A semblance of something, of an idea. I'm not talking to a person. So right there you already have that dividing. And so, and just their. The way that they dress, that. That's how they almost project themselves as sort of like, as a thing rather than as a human being.\n[13:42] Matt: Maybe that's what discourse being online, whether it's via social media or even working remotely through zoom calls, why that's what that does is it makes you talk to an idea rather than a person.\n[14:01] Michael: It's an abstraction.\n[14:02] Matt: Yeah, it's an abstraction.\n[14:07] Michael: Well, I think just kind of tangentially, it's like the whole idea of. I'm seeing a lot more CEOs and business people talk about coming back into the workplace and just how important it is that. You know, I don't know if it was the all in podcast or if it was that Google guy that kind of made those comments about\n[14:28] Matt: Sergey.\n[14:29] Michael: Yeah. Is that him? I think he's retired. He was retired from Google. He was an old dude, he was giving a talk at some college. Ah, shit, forgot his name. But he was just talking about how, you know, you know, if you're a startup, you know you're going to meet in person every day.\n[14:48] Matt: Yeah.\n[14:48] Michael: And be around each other because that's where ideas come from. Is that sort of like that synergy of being together?\n[14:55] Matt: Right.\n[14:57] Michael: And. And you're also going to be working hard. There's no such thing as nine to five. You know, it's like you work as the work is. Needs to be done and that's just startup culture. And so people that are not going to be a part of that or want to do the startup thing and not have that, you're just not going to succeed, you know.\n[15:14] Matt: Yeah,\n[15:15] Michael: so. So I think there's, that there's a, there's the same idea that I think is showing up in business as well as Internet even.\n[15:24] Matt: I think Elon Musk said that he feels like remote work is immoral.\n[15:28] Michael: Yeah, that was kind of interesting. I thought that was a little excessive. But I get it though. I see where he's going with it.\n[15:33] Matt: How many do you think it's excessive? But I also, also I think I see what he means by that. I think we do have. A moral obligation to show up in our lives, in a sense to show up and do something. And a lot of that is to make everything as beautiful and as functional as possible. And you don't do that. It reminds me of that quote, like, you don't own anything you can't protect and you don't know anything that you haven't spent time with. And if you aren't there, you can't very well protect it. And if you aren't spending physical time with it, then you aren't. You cannot do the best job you possibly could do. And you might say, well, you know, we're a software company. What we build exists in computers. I can spend time with it from my home just as well as I can from an office. But the response to that is, well, yeah, but that software program is a manifestation of the creative ideation of a group of people. And if you haven't spent time with that group of people, then you don't very well know how to communicate with them. So, so you are not fulfilling your moral obligation as a human to show up and do something and make everything as beautiful and functional as possible. You might be successful at your software company, but it could be better. And you know, I, I have found I've done a, a decent amount of in person Work on software and a decent amount remotely. I'm working remotely right now. And I found that the biggest hurdle that I have to overcome on a day to day basis has to do with communication. How do we communicate ideas? It's much harder than it seems like it should be. And I have had found instances where I've tried to explain an idea I have in as clearest of terms that I can possibly come up with. And the thing that reflects out of the next person's head of what I said is completely different. I mean, it's a terrible game of telephone. And I do think that being in person would cut out 80% of that miscommunication because of the response of body language. And you can stand around and pick up physical objects and write on whiteboards. And so I think I get it.\n[18:19] Michael: It's also just that time difference between, oh, I need to ask this person this thing. Okay, well, I need to schedule a zoom. Are they available right now? Where you might just stick your head in like, hey, what's going on?\n[18:30] Matt: Yeah,\n[18:31] Michael: yeah, something real quick because I find that too. Like today, my director of retail operations, he goes around to all the stores, but I find that whenever he comes into the roasting facility, it's like all of a sudden it just activates a whole bunch of things that has to do with him and his role, but also how it affects our director of coffee or sales manager or,\n[18:56] Matt: you\n[18:56] Michael: know, it's like all. It sort of like activates, you know, and then when he's, when he's around doing his job, you know, it's like going to the different stores and doing the things. And I might call him for maybe one or two of those things that might, that came up because he was in, in the, in the same building as we are. So I just, I think that we've kind of lost like how valuable that actually is to work together.\n[19:21] Matt: Yeah.\n[19:22] Michael: You know,\n[19:26] Matt: but maybe there's another version of individualized shadows on cave walls that happens when you work remotely and, and you have to spend a lot of time reconciling the differences. And just for the same reason that sense making seems to need, if not require discussing things in person. It's not that it can't get done otherwise, but it happens much more readily in person.\n[19:55] Michael: We also don't know what's going on because there's a case in Florida where all these ballot places didn't get enough ballot paper, just paper. And so they're having a hard time. Oh, wait, was this Travis County? Shoot, I forget which One, I think it was Florida, but he just got brought up on charges on this. He was actually working two jobs, so his job was working for the state, and he also had another job, and. And it just didn't get done. It's like. Well, if. If you meet. If you come in in person, that's harder to hide things, you know, because, you know, you're around them and. And you're like, wait a minute. You shouldn't. You shouldn't. You should be up on this. This memo went out this morning, and everyone is meeting on this right now, where if you're remote, you kind of can hide behind all the different things, you know?\n[20:49] Matt: Yeah. I think another element of that is. I mean, this applies to work, but I also think it applies to the cave wall problem in general, which is that, you know, I bring this up a lot, but Iain McGilchrist said that all language is metaphorical, and when we're trying to wrestle with ideas, we don't. Well, they're not well articulated. Otherwise they wouldn't be ideas. They would be something else. And so when you're trying to figure something out, like trying to make sense of the political climate or trying to make sense of a war happening thousands of miles away, or even just what's happening with news across the country, which is very far away, you can't go see for yourself, or at least it's very difficult to. So you're wrestling with things that you're grasping for the concepts, you're grasping for the ideas. And so you tend to be in a very metaphorical space. I mean, that's the reason that Plato's cave wall makes a lot of sense. It becomes a container. This allegory becomes a container that we can then use to decode other things. And when you're with people in person, you aren't just trying to solve problems and tackle ideas. You're also doing other things, like sitting down for a beer. You end up talking about your families and you talk about your interests, and you crack jokes, and all of that becomes potential metaphorical material that you can use to decode other things. I know how to talk your language because I have met your kids and your wife, or I know that you're single or divorced or widowed or whatever it is. I know enough about you that I know how to talk to you. And being with people in person arms you with that information. You need to do that, you know, or even, like, I. I've been in therapy for a while, and I used to go in person to therapy, and now my Therapist only does it over zoom after Covid. And I've noticed that there's a big difference. Like when I'm in person in therapy, I'm in this man's office. So I'm looking around, I'm seeing the books on his shelves and the pictures on the wall and the things that he has and noticing differences week to week. And it gives me an impression of the man that in small ways helps facilitate conversation. But on zoom, I just see his face and just hear his words. I don't feel his body movement because I can't see much of it. And I don't see his space, which is an extension of his mind, which I'm literally sitting in when I'm in his office. It's a much more effective way to communicate, especially when you're dealing with things that, that you don't, you know, you don't have a well established understanding and sort of a script for how to talk about them, you know, and that's especially true in therapy because you're trying to figure yourself out, which starts with the admission, I don't know myself and I'm having issues that I don't even know how to begin to tackle. I need help.\n[24:26] Michael: I wonder if that's even just given that certain situation of therapy is like. Because if you're doing it over zoom, you're in your own environment that's familiar to you and. And by going somewhere else that's not familiar, it seems like that would be easier to open up because you're not in a familiar place and so you're more willing to explore. It's the same thing. When you go on vacation, you notice a lot more things. Food tastes better. Uh, you know, water tastes better, wine tastes better. You know, it's\n[25:00] Matt: like, yeah,\n[25:00] Michael: it's like. And you're also like, oh, look at that building where, you know, in Austin, Texas was like, you know, I'm walking around all these things that somebody on vacation would be just like, oh, look at that. That's so cool. So I think there's something about moving into that environment, especially in therapy. Like you're going into a space that's specifically for that reason, you know, That's so interesting. Like, Yeah, it's like, I think that's something that's even more difficult with our, just our online lives, is that we're not, we're never traversing into other spaces when we were only interacting, whether it be through Twitter, Facebook, Instagram.\n[25:48] Matt: Yeah,\n[25:49] Michael: you know, we're not actually going to places and seeing you Know, for ourselves, we're relying on so many people to kind of, like, interpret the shadows for us.\n[26:00] Matt: Right.\n[26:01] Michael: And maybe somewhere. That's.\n[26:03] Matt: That's an interesting point. Like, so much of the news we consume is not even the shadows on the wall. It's the inter. Someone else's interpretation of the shadows on the wall, and they're not even seeing the same shadows you're seeing. So you're, like, four levels removed.\n[26:17] Michael: Yeah, well, it's like I was telling Alison. I was like, there's. There's. There's some things we need to. To get right. And one of those things is covet. Like, you know, like, there needs to be something that be, like, some sort of national thing where we just like, hey, here's what we messed up. Here's what we got. Right. You know, like, just to have that settled. Yeah. So we don't announce. I was like, oh, well, why do we want to. Well, I don't want to relive that, you know, And I think that's because during that whole period, there were so many different narratives that were going on that we come to find out that there's. It was just, like, bad storytelling as far as the narrative was. The shadows were going, you know, And. And you. And I felt that, too, is like, we're looking at these shadows on the wall, and someone's saying, like, look, it's a bear. I'm like, I don't. I see a lizard. Like, you see a bear. Like, how do you. How do you get. Okay. I can kind of. I squint and look to the left. It's. It kind of looks like a bear, you know?\n[27:16] Matt: Yeah, well, that's kind of. I. I mean, I agree with your point. And maybe to use the more recent example of the assassination attempt, like, we should get. Be working to acquire the best understanding that is possible of what happened there.\n[27:35] Michael: Yeah.\n[27:35] Matt: Because, I mean, it's a. Despite the fact that there were those on the left that said things like, don't miss next time, there are those people who would have liked to have seen him get shot. I was with somebody when that news was breaking, and I was with a group of people, and I said, oh, my gosh, there's been an assassination attempt on Donald Trump. Somebody went, sweet. There are those people. And, you know, I accept that, but. I kind of lost my train of thought. There are some very disturbing possibilities. Was this a disgruntled or, you know, insane young man taking out his grudge on a politician he didn't like, or was this something Else. And a lot of the evidence seems to suggest it was something else, and there were other people involved. Were those other people foreign adversaries? Were they internal? You know, these are. These are things you should know. But it seems like even though this just happened a month and a half ago or less, even a little bit less, it's been completely dropped by everyone except for a couple of persistent independent investigators on Twitter, notably John Cullen and Chris Martenson. And that's kind of disturbing.\n[29:25] Michael: Yeah.\n[29:27] Matt: You know, it may be that more people died during COVID of the COVID response measures than died of COVID Actually, it's probably very likely that that's the case. And if that's the case, we should know what happened so we don't do it again. But we don't seem interested as a culture in. In reconciling our different cave wall shadows, much less getting out of the cave.\n[30:07] Michael: I think that's kind of part of it, is that's kind of our goal. I mean, obviously in the Plato remark, it's like you kind of never actually get out of the cave. You know, there is this idea he comes out and sees, you know, the world for the first time, you know?\n[30:19] Matt: Right.\n[30:21] Michael: But I think that's like, there's. There's so many examples of this that we just have kind of moved on and we don't reconcile ourselves. And I think that's what leads to the division even more, is whenever, you know, the case is made and presented and the dissent. The dissenting voices continue to be answered, you know, because we need dissenting voices. But at some point, that dissent gets overwhelmed with what is more what was the most likely thing to have happened, you know, and then as we. As there is descending, voices that will start to suss out even more. Because, I mean, that's the thing, you know, Joe Biden, you know, everyone watched him last night at the DNC where he starts talking about electricity and women's rights and women's bodies and stuff. And you're like, I just saw that. Did you guys see that? You know, it's like the debate, and it's like there's no talk about it at all. So it's almost like in that sense, they're like, you don't see anything. These are not the droids you're looking for.\n[31:28] Matt: Yeah, totally. I was thinking about. So I watched a little bit of the RNC and I watched a little bit of the DNC and saw both of them primarily on. On Twitter. And, you know, perhaps because of where I seem to be standing politically at least at the moment. I was having this, this thought a lot more watching the dnc, which was sort of this, what you just described. Like, are other people seeing this? Are they really saying that that's crazy? And they're saying absolutely insane things like Michelle Obama said Kamala Harris is the most qualified presidential candidate in history. And I thought, Really? And you know, people are cheering and I'm thinking, what the fuck this is. That's crazy.\n[32:31] Michael: Yeah.\n[32:31] Matt: And I'm not even trying to like be negative about Kamala Harris. I'm just saying, like, objectively, up until like four seconds ago, she was pretty widely dismissed as not even like worth paying any attention to. And nobody's explained how we all got that wrong. And she's actually this other thing. And everybody's just cheering a whole auditorium worth of people cheering. And there's so many statements like this that just seem absolutely like in like nuts. But I think that, I think that the people inside that headspace where you say things like, Donald Trump is an existential threat and a threat to more democracy. We need to defeat him at any cost. And they're thinking, well, it doesn't really matter. This is another reason. I think we live in a post truth society. It doesn't really matter whether or not that statement is true. What matters is that we gather around to make sure that we get this candidate elected. Because the alternative is whatever your worst nightmare is. And I think you sort of have this. Did you watch or read the book Silo?\n[33:56] Michael: I watched the movie or the,\n[33:58] Matt: the series? Yeah. It's like you have everybody working together in order to stay locked up inside this, inside this headspace, inside this particular brand name of approved shadow Shadows on the wall. And nobody rationality actually works against you inside the Silo. You know, if you think rationally about what you're seeing and experiencing, you become a criminal. You become not only a dissident, but you must be murdered at that point. And that feels scary to me. That feels really scary to me. And I think that there's some truth that politically both of our parties are pathological. And I don't think that we. The founders warned about a two party system for good reason, but I think that this is much more invigorated and celebrated. The inversion of truth, the irrelevance of truth, the abandonment of principle seem to be very core to the left at this period in time,\n[35:24] Michael: especially their efforts to keep RFK out of the.\n[35:27] Matt: Yeah.\n[35:28] Michael: Off the ballot. It's like they're spending millions of dollars in Lawsuits to keep him off the ballot in other states. And it's like, so anybody who is. Who'd be. Who would just raise up as an independent. It's not that you have to put forth your ideas. It's also, you have to have the money to fight organizations like the DNC just to get your name on the ballot, even if you're gaining that popularity and support. But if you can create enough, you know, enough bridge or enough walls between him and, you know, actually being effective, then you can keep people like him off the. Off the ballot. You know, it just seems. It just seems like anti. Anti American to. To do that. It's like, no, let's let the best ideas win. If you're, if you think. If you think you're the best candidate, then you should welcome that because it's going to make you look better if you have the best ideas.\n[36:31] Matt: Well, and I'm just like, I'm totally fed up with the Democratic Party lecturing everyone on democracy when they are anti Democratic at almost every turn. They denied RFK, Secret Service. They tried to keep him off the ballot. That's not democracy.\n[36:59] Michael: Yeah.\n[37:00] Matt: They shoved Joe Biden out of his candidacy and installed Kamala. They took the guy that everybody voted for in the primary and removed him against his will and installed somebody that nobody has ever voted for ever. Not to mention the primary was rigged in Joe Biden's favor. You know, all the, the shit that they pulled, the DNC pulled in the 2020. Yeah, well, in the Bernie Sanders thing that was in 2016, like, he was told to step aside for Hillary Clinton. And it, you know, the candidates, the primaries have been a joke for years and years. There's nothing democratic about this.\n[37:48] Michael: Yeah. The higher ups pick the candidate that everyone's going to vote for and ask the ones to step aside that are not, you know.\n[37:55] Matt: Yeah, Well, I don't think they pick the candidate that people are going to vote for. I think they pick the candidate that they can control.\n[38:02] Michael: Yeah, that makes more sense.\n[38:03] Matt: That's why. That's why RFK was running as an independent. They wanted nothing to do with him.\n[38:10] Michael: Yeah. They didn't want some of the challenge.\n[38:12] Matt: Yeah.\n[38:14] Michael: Which a lot of stuff I get from, like. Like if you're wanting to win a war or control a society, it's like. Yeah, that's how you'd play this game.\n[38:26] Matt: Yeah.\n[38:26] Michael: But this is not. The US Is not about that game.\n[38:30] Matt: It's not supposed to be about controlling our society. It's supposed to be about representative government and the people Chose Joe Biden.\n[38:38] Michael: Yeah.\n[38:38] Matt: You know, there. There were clearly other ways to handle the fact that the people chose Joe Biden.\n[38:44] Michael: Well, that's the whole thing, too, is like, you know, Joe Biden is the president. Like, why would he step aside? Why would he not run for another term? And everybody knows the answer to this, but they're going to hide it underneath some other idea, which is just infuriating. You know, the idea that he's passing the torch and that it's. It's Kamala's time. It's like it wasn't Kamala's time until about an hour ago. Whenever. And who knows if he actually even knew that this was happening, you know, and was told afterwards.\n[39:17] Matt: Yeah,\n[39:18] Michael: there's. There's some questions about that because he didn't show up.\n[39:21] Matt: Well, do you see that clip of Nancy Pelosi saying that she didn't think Joe Biden wrote the letter that he posted when he resigned?\n[39:27] Michael: I didn't see that. Yeah. Oh, God. But it does. It doesn't seem like it, honestly, but if. If. If a president was going to make that decision, like, he doesn't write a letter. Like he addresses the nation.\n[39:39] Matt: Right. Well, and it's so interesting, at the DNC during his speech, the crowd started chanting, thank you, Joe.\n[39:45] Michael: Yeah.\n[39:46] Matt: Which was like, thank you for\n[39:48] Michael: stepping.\n[39:48] Matt: Stepping aside.\n[39:50] Michael: Yeah.\n[39:50] Matt: And nobody seems to be very bothered by the fact that he's still the President of the goddamn United States while we are involved in two wars. That's. It's just. It's. It's reached a level of bizarre in the Democratic Party that I don't know. What is there to even say about it. And it's continuing. It's beyond reasonability. It's beyond a reasonable doubt. The party needs to go into an insane asylum. Yeah.\n[40:31] Michael: Which is crazy, too, because, I mean, so even Kamala Harris hasn't done any interviews. I mean, I know up until, like. Like three days ago this was true. I don't know if she's done anything since. But she's done no interviews since her time that she's announced her presidency.\n[40:45] Matt: No, she's done none and has not spoken to reporters either. I saw that, like, two days ago, a reporter managed to ask her how she planned to pay for the economic policies which she has put forward, which include, like, child childhood tax credits,\n[41:08] Michael: like childcare is in there somewhere too.\n[41:10] Matt: Yeah. Bringing. Bringing down the price controls on groceries, all kinds of things. They just said, how do you plan to pay for that? And her answer was, basically, she said, return on Investment, like, seven times.\n[41:22] Michael: Yeah. But didn't explain why.\n[41:24] Matt: Didn't. Didn't answer the question at all. It's\n[41:26] Michael: like, do you know what? Return on investment didn't\n[41:28] Matt: make any sense in what she did say. Yeah. I mean, I keep having this thought, like, you know, if I was at a company, if. If I'm at my company that I work for right now, and the board comes and says, we're ousting your current CEO and we're installing this person as the CEO. And I\n[41:46] Michael: know you got to rephrase that differently.\n[41:47] Matt: Okay.\n[41:48] Michael: Because they wouldn't outright say that. They would say, given the Joe Biden situation.\n[41:54] Matt: Right. Okay. So my current CEO comes and steps down, and the board chooses a new CEO, and a person shows up who cackles the way Kamala does, repeats herself constantly, and says things that are meaningless and make no sense and are completely divorced from the context of anything that's relevant to the company or to us. I know that every person sitting with me listening to this person who's supposed to be the CEO or\n[42:28] Michael: at least start talking about Joy.\n[42:29] Matt: Yeah. Or just like. Right. And everyone left. Right. Whatever. Who works for the company, we'd be looking at each other, like, should we be looking for new jobs? Because this is clearly not going to work.\n[42:44] Michael: Or it's even worse than that. I mean, you're talking about your. Your CEO, or let's just call your president of their company steps down, and, you know there's something weird going on already, and you can't. And it's like, it's kind of office gossip anyways. And then the vice president steps into the president's position. You're like, going, wait a minute. Like, we all been around, and we've had no contact with this person the entire time they've been here. And so how's this person gonna lead? Like, you need to come in and tell me how you're gonna lead, because I have not seen anything\n[43:21] Matt: right\n[43:23] Michael: on your end.\n[43:24] Matt: Well, and this is what scares me. And Because I think, you know, at some level, the analogy makes sense. At the local level, because we understand the local level, because we know these people. And it's like, maybe this is back to the idea of being in person with people. I tend to be politically just sort of slightly left. I think anybody who passively listened to our podcast lately would probably call me.\n[43:55] Michael: Right. For sure.\n[43:55] Matt: Right. For sure. Although, you know, in whatever. I don't care. I have worked with people that I knew. Knew to be very extreme. Right. And also people who I knew to be extreme left. And yet we had a ton in common and we could read each other's facial expressions in meetings that we knew were going haywire or whatever. Or like, you know, something politically happens at the company and we're like, oh, this is gonna be a disaster. You know, we can all see the same thing. It's back to the cave wall, I suppose, but maybe it's hard to project or scale that up to a country level. And so it seems like we've all just. Or a large part of the country has just stopped giving a damn about the reality of anything and are just accepting. You know, it's like you're floating in the ocean and the waves are kicking you around. This way. Joe Biden doesn't have cognitive decline. Oh, wait, he actually does. Kamala is the most unpopular VP by polling statistics of all time. Actually, she's the most qualified candidate of all time. And everybody's just like, yay, yay, this way, that way. But maybe we just don't care because we've all resigned ourselves to the idea, maybe via Joe Biden, that despite what you thought of him, nobody really expected that he was calling the shots. I mean, the man has been on vacation, statistically 40% of his presidency. And we were all like, it's not fun, you know, whatever.\n[45:37] Michael: Yeah, it's a tough job. Like, he needs to take breaks and stuff. Yeah,\n[45:40] Matt: well. And he's got a cabinet and he's got his people and\n[45:43] Michael: he can do work from anywhere.\n[45:45] Matt: So I wonder to what extent we're comfortable with. With that. And if we are, I'm scared of that. Because it is important to have a leader, whether that's at a company or at the country level or even at your. The level of your home.\n[46:02] Michael: Yeah.\n[46:03] Matt: And that isn't about power and it isn't about control. It's about. Leading. It's about pointing the way. It's pointing the direction and inspiring and gathering and motivating the people that can move towards that direction. And without that, what are we? We're just completely reactionary, which is the way that we've been with Russia, it's the way that we've been with Israel, Gaza. We aren't leading. We don't have leaders. Joe Biden's checked out and we need somebody who can make decisions and say, we're doing this, we're going this direction. It's going to be hard, it's going to be unpopular to some, but something needs to be done and we're going to do it.\n[46:58] Michael: Yeah. Yeah. I Definitely. Think of all the stuff I've listened to with RFK, he had the most. Had the most to say about more topics than I've ever heard from probably any presidential candidate.\n[47:16] Matt: Oh, yeah. For sure. In my. Any candidate in my lifetime.\n[47:19] Michael: Yeah. I mean, it's also that we are able. We have the opportunity to get to know our candidates more with the. With the advent of podcast, and I think that's been really fascinating to see, like, how RFK and Trump have been using that medium more for people to get to know.\n[47:37] Matt: Totally. And how many podcasts have you heard Joe Biden on?\n[47:40] Michael: Or Kamala. Yeah. Or\n[47:41] Matt: Kamala. No. Like, the answer is zero.\n[47:43] Michael: Yeah, I think I saw Kamala on one, but it was just really. Again. Or a few that. But it was just. It was. I've seen her on a radio\n[47:49] Matt: show\n[47:49] Michael: from\n[47:50] Matt: years ago.\n[47:52] Michael: Yeah. So it's just. It's. It's a lot. They're a lot more available to us because if you do an hour or two hour, you know, podcast, it's like you're gonna reveal more about yourself.\n[48:03] Matt: Right.\n[48:03] Michael: Than if you're just standing on a stage in front of people giving a. A lecture, you know, And I think that's been. I think that's actually been the fascinating thing with Trump. Even, like, when he. When I was on the all in podcast, is Jason Calacanis. Calicanis is. Is. He even changed his attitude towards Trump after meeting him and talking to him.\n[48:26] Matt: Totally.\n[48:26] Michael: And it still wasn't long enough. Like, an hour was not long enough on that podcast for him. But you also saw that, you know, Trump was likable and, like, he answered things, but you also saw that he wasn't thorough in his answers. And that really bothered me about Trump is like, you're not very thorough and how you explain the things that you're wanting to accomplish. Right. Where RFK, I felt a lot more like he was a lot more thorough in his explanations. Whether you agreed with him or not, there is something to address.\n[48:56] Matt: Yeah, well, that's. That's a really interesting point. Like, if I think about that in terms of my experience in business, generally, the higher up a corporate ladder a person is, the less of a thorough understanding of concepts they have. And generally they say, I need to bring my CTO in to speak to that, or I need to bring my COO or whatever, and that's fine. Yeah. RFK is kind of an anomaly. He is. Because that man is digging deep into topics and then writing books about them, you know, and Trump's never been that way. And I agree with you. Like, he. He glosses over things to an extent that disappoints me.\n[49:40] Michael: Yeah. It's not satisfying.\n[49:41] Matt: Right. Where I'm very compelled by RFK. And I would have confidence if he were our president, and when he made a decision, I would basically have. Because of what I know of his past and the things he's been involved in. If he made a decision, I would be like, I know that he knows more about that topic than I do because he's obsessed with these sorts of things, whereas Trump. I think Trump did a lot of good things in his presidency, and I think he relies on his gut a lot. I think his gut tends to be right a lot. You know, but that's a little shakier. That's a little scarier.\n[50:21] Michael: And whether you. A lot of people say, like, Trump doesn't listen, but I think Trump listens a lot more than what people give him credit for. Like, he's almost out there like a comedian out there trying material out and seeing what sticks.\n[50:35] Matt: Totally. You can't have a sense of humor like he does without listening. And you can't be as good with people as he is without listening.\n[50:43] Michael: Yeah.\n[50:44] Matt: Or as good on tv. Like, you've got to be, you know, paying attention to people.\n[50:49] Michael: Yeah. Yeah. That's one area. That's where I think RFK gets kind of a bad. A negative in my book, is just. It's really hard to listen to him, and I think that's\n[51:01] Matt: because of his. His vocal\n[51:03] Michael: damage. And that's really. That's hard to. I think that's just a reality that I think is\n[51:08] Matt: communicating. Yeah. Spasmatic dysphonia, I think it's called. Apparently, Scott Adams had that and he got it fixed.\n[51:15] Michael: Oh, wow.\n[51:17] Matt: I saw him tweeting about it a while back. He was saying he wasn't really able to get into RFK's people with his suggestions on how he handled it. But, yeah, that is unfortunate. But the content of the man is quite impressive.\n[51:34] Michael: So I think that's hard because, I mean, you and I tend to be centrist. We both actually are center, slight left. You know, it's like, you know, if you look at the. Whatever that polling thing is.\n[51:49] Matt: The political compass.\n[51:50] Michael: Political compass. Yeah. And for whatever worth that's worth, too. I don't know. But the. The thing is, is, like, I just cannot understand what the Democrats are doing. Like, I. I tend. I want to always put the benefit of the doubt out there, you know, And I just can't get past that there's just no substance in what they're pedaling right now and, and just really frustrating to see that. You know, it's like that that's just not super obvious. I mean, maybe it is. And like we, we come, come November, it's like, you know, you know, like Kamala doesn't get the votes she needs, but.\n[52:37] Matt: Right.\n[52:37] Michael: But again, what's important for people and, and like when are we gonna be past like externalities and just what are the things that were important and valuable?\n[52:50] Matt: I think so I'll just state up front. I, I think it's really important that the, the Harris waltz ticket does not win. I think it would be horrible for the country.\n[53:06] Michael: Yeah, we even talked about the VP pick\n[53:07] Matt: based on policies alone, to the extent that they've even talked about their policies. But you know, when, when they're talking about imposing term limits on the Supreme Court and get very concerned, for example, when they're talking about price controls on grocery stores, they get very concerned. This is really dangerous stuff. Nuclear war and World War Three. I'm very concerned. This is very dangerous stuff. And I don't see, despite the fact they say we need a ceasefire now. From my limited understanding of the Israel Gaza conflict, what has it been, 60 years and they haven't gotten a ceasefire. That's not the solution. So take it more seriously and get some more nuance, please. But it isn't as though if they lose in November, I will sigh some sort of relief. I'm more disturbed. That the machine can operate in the first place. The machine that inverts every truth. So it seems to me the machine that can scream about democracy and yet be anti democratic at every move, that that machine is allowed to operate and cheered on by millions of people. That concerns me.\n[54:43] Michael: Well, I think in that too, it's like I'm okay with the machine operating because this is, I think that's where like, you know, we want these things to be out in the light. It's just, it's just, it's more baffling to me. I think this, this was, this was your point. But it's it that we're going along. We're actually, we're propping up that machine more. You know, as far as like our media props it up, you know, our political elites on that side or everyone's propping up like where's the dissent this. And even like Shapiro is one of the, is a VP candidate, you know, there's a lot of like not nice things that were happening behind the scenes\n[55:21] Matt: to Him.\n[55:22] Michael: To him.\n[55:22] Matt: Yeah.\n[55:23] Michael: And so it's like, it's more important for me to get in line with the party, the party line than to have a descending voice. And maybe you can even say that with. I think you can say that even on the. On the Republican side. Like, you know, J.D. vance was against Trump. You know, like, he did not like Trump, and now he's his running mate. Yeah. It's like, I would like to know is, like, how did that change? Is\n[55:51] Matt: that true, though?\n[55:52] Michael: That's. I see. I don't know. That's. That's\n[55:54] Matt: what I see reported.\n[55:55] Michael: That's why I see reported. And I don't. I don't know what source that is or how that's set, but that's the thing is like.\n[56:00] Matt: Or if that's just another shadow on the wall. Yeah. I don't know.\n[56:03] Michael: It's another Russia game.\n[56:04] Matt: Well, this is another thing that concerns me. It's like back to the, you know, we should figure out what happened during COVID We should figure out what happened during the Trump assassination. We should figure out what happened with Joe Biden. We should figure out what happened with Jeffrey Epstein. We should figure out. Right. Like. But we're not a serious enough people to actually, like, demand that our elected leaders go find the answers to these things. We just. We're cheering because Kamala is Joy.\n[56:34] Michael: Yeah.\n[56:35] Matt: You know, or like, Trump got a zinger in or came up with a new nickname or whatever it is. You know, I. That's another thing that I'm very disappointed in Trump in is like, he got had by the health community, the health establishment, the cdc, the fda, Anthony\n[57:02] Michael: Fauci.\n[57:03] Matt: Fauci. And either he doesn't know that or he's not willing to admit it.\n[57:11] Michael: He's complicit in it, too. Oh,\n[57:12] Matt: he's complicit in it. Yeah. Actually, I didn't, you know, consider that necessarily, but no, we should know what happened. And I think RFK at least was saying he was going to get to the bottom of it. Trump says he'll get into the bottom of some things, but then again, he said he was going to declassify the JFK assassination files, and he didn't do that. And I think he said he was going to pardon Julian Assange and didn't do that. And the Democrats, every single one of them doesn't want information about anything. As far as I can tell. They just want everybody else to shut up. So. Gosh.\n[58:03] Michael: Wow.\n[58:04] Matt: I know.\n[58:06] Michael: But I think.\n[58:06] Matt: Can we just reset the simulation back to, like, 1993.\n[58:11] Michael: Exactly. It really was. I think Clinton was like, the last, you know.\n[58:18] Matt: Oh, I just like the 90s. I'm not talking about Clinton.\n[58:21] Michael: I feel like Clinton might kind of like, represented that sort of, like, after Clinton at all. And not that there wasn't shitty stuff going on before and all that kind of stuff. It's just.\n[58:29] Matt: Right.\n[58:29] Michael: It just seems like it's. It might be just because we're, you know, air quotes, more informed, you know, or there's more ways for misinformation to get out there, you know? Yeah. It's just really difficult to. To parse through all the different media outlets and things people are saying and reading, you know, between the lines of all that is happening. And part of it is. Is like. I mean, I get it, too. It's like, give me something I can believe in. Like, you know, for. On Kamala's side at this. Like, you know, I can. I can. I can paint the picture. That's inspiring. It's like, you know, here's a woman, you know, Indian slash black woman that is, you know, running for president. It's something new. It's something that's never been done before. There's a certain amount of hope in that idea of something new and something different that's never happened before. So there's an idea there that I see people want to get behind, but then when you start peeling back and get to the merit aspect of things, that's where it gets. It gets messy and dirty. So I think that's why they're. They're using the joy thing. They want to. They want to. They want to keep people in fairy tale land, you know, with the story, and it's a great story. You know, again, I want joy. I want people to be happy, you know, I want people to, you know, have great lives and be taken care of and stuff.\n[60:05] Matt: Yeah.\n[60:07] Michael: But there's also realities out there that we have to deal with, and I need somebody serious to do that. And, you know, maybe sometimes it's just not. It's not very joyful.\n[60:14] Matt: Right.\n[60:15] Michael: It's actually really hard. I mean, anybody who runs a business knows that. It's like, yeah, it's real romantic. You own your own business. Great. It sucks and it's hard.\n[60:23] Matt: Yeah.\n[60:24] Michael: And I love it. But it's hard and it sucks.\n[60:28] Matt: Right.\n[60:28] Michael: Elon said it's like eating glass and something else. And it's like. It's like, yeah, it's like eating glass and saying, I'll have another.\n[60:41] Matt: Yeah. I think. We should be demanding, basically, that the people who are applying. I mean, a presidential election is a person doing a job interview with the American people. We are hiring.\n[61:03] Michael: Yeah,\n[61:04] Matt: we are hiring for the most powerful and most difficult to do position on the planet. You should at least explain to us why you even want that. For one thing, I mean, the. The vulnerability is extreme. And by the way, you know, go look at Barack Obama in 2008 versus 2016. It ages you quite terribly. Look at pictures of Carter. Look at pictures of Bill Clinton right now. He doesn't look good. Nothing seems to affect Trump. He seems to be about the exact same as he always is. He's just like you all. I don't really care, but. Yeah,\n[61:57] Michael: that's true. I like how you said that, too. It's like, we're hiring right now. Yeah. Hey, guys, Everyone out there, we're hiring. It's like, we need to go through the hiring process. It's like,\n[62:07] Matt: yeah, explain to me why you're going to be good at the hardest job in the world. And the fact that you're joyful isn't an explanation.\n[62:14] Michael: Yeah. It's like, okay, okay, that's. That's cool. That's. That's a mark right there. It's like, hey, you know what? You got a good attitude. You're joyful. All right, cool. I like that. You know, how are you at customer service? How are you at the quality? Can you. Can you make a. A good beverage? You know, can you stick in it? When the line's long and you have 30 people and drinks are coming out, it's like, can you keep your cool? You know, can you make decisions? Something goes wrong, like, the POS system goes out. Are you just gonna be like, oh, this. I'm out of here. You know? Or are you gonna try to trouble. Shoot. You know, it's like, that's what you do in interviews. You're trying to suss out the character as well as their ability.\n[62:54] Matt: Right.\n[62:55] Michael: And, you know, somebody's gender is not a part of the job qualifications. Like, that's actually. Like, you're not allowed to. That's actually\n[63:04] Matt: illegal.\n[63:05] Michael: It's illegal when you're\n[63:06] Matt: hiring. Yeah, totally. Well. And so in this job interview that the American citizens are holding right now, Kamala is refusing to answer any questions. And RFK and Donald Trump are going on podcasts. Donald Trump is going to speak at the bn B A N F or B and A B A N, A J Bureau of African American National Journalists or something like that. Um, Kamala was invited to. She declined. Trump went and spoke anyway. They're all hostile to him. Um, you know, at least RFK and Donald Trump are showing up to the job interview. Kamala isn't. And the only response I've heard from anybody in her campaign is like, well, she's talking to, she's talking directly to the American voters. Meaning she's going out and having rally campaign events. Like, no, that's not submitting to an interview.\n[64:04] Michael: Yeah, that's a controlled environment where you're dictating.\n[64:07] Matt: It's like a candidate is applying for a job at my company. I say, I'd like to bring you in for an interview. And they're like, actually, I'm just posting my thoughts to Twitter or Instagram. You could watch that if you want. I'm like, and next.\n[64:24] Michael: I really like this whole job interview play because that's what it actually is. It makes a lot of sense. Huh.\n[64:33] Matt: Well, should we leave it there?\n[64:37] Michael: Yeah. I don't know. Do we need to bring\n[64:38] Matt: up\n[64:38] Michael: idea. Bring it back to the Plato's Cave thing for maybe a second?\n[64:42] Matt: Okay.\n[64:45] Michael: I think that's the part that we do, we do need is to have a shared vision. And even us as American people, it's like, that's something that we all should share, is like, hey, guys, we're interviewing somebody for a job. It's like, like we need to be tough on this person and make sure they're qualified. I mean, just think of it like if you're. Even if you want to look at it as a babysitter, you know, it's like to watch your kids, it's like you're not going to just let somebody in there.\n[65:12] Matt: Right.\n[65:13] Michael: Without really understanding where they're coming from.\n[65:16] Matt: Yeah.\n[65:18] Michael: And you know, it's like in, you know, if you're one, one issue voter, like, I get that, you know, but, but we're actually, I mean, if you're, if you're running a company, you can't just be concerned about one division. If there's like 20 divisions in your company, you can't be a one issue voter. You know, it's like you have to think, okay, hey, they're not strong in this area, but they're strong in these other seven. And they're pretty good at these other five and three, they're kind of pretty weak at. And, and that's pretty much like you're never going to find somebody who's across the board, great in every category. And so I think that's why it's, it's important for us to look at Somebody broader than just maybe one issue. Although I do get it because I think there's, there's passion, there's passionate people of, you know, one issue and sometimes you just don't have the time. But, but hopefully as people we can, like,\n[66:17] Matt: you know, if you've ever\n[66:18] Michael: outsource that,\n[66:21] Matt: I say this as if you haven't, but if you've ever been on like a hiring board, you know, making decisions about candidates and you, you gather the, you know, four or five interviews that people did. You know, sometimes one person becomes a single issue voter on a candidate. They're like, no, I think he's or she is so strong in this one area that it's going to be so great for us. You know, in other departments have different concerns. It's like, yeah, they're great on that, but they're like, we're really lacking here. And so it's almost like this is why you need distributed decision making. Like, we actually want the single issue voter to be single issue.\n[67:05] Michael: Yeah.\n[67:06] Matt: Because, you know, maybe that idea needs to be like, indexed for a little bit higher, just like you want. Like I want. If I'm working on hiring a candidate, I want the people that interview that candidate to tell me what they actually think. Because if they're not telling me what they actually think, then what. How can I make a decision?\n[67:25] Michael: Yeah.\n[67:27] Matt: And if, if I'm submitting, if I'm doing an interview and submitting the interview notes to the person making the decision, it's like I'm going to tell them what I actually think and it's their decision to make. Yeah, they're using my data as a, as one of their inputs, but they have other inputs. So I do think that something like, well, democracy, sort of like free markets is. It's distributed thinking and it has its downsides. And who said democracy is the worst form of government other than every other form of government? You know, it's got its downsides, but the, to the extent that it works, it works because it aggregates the honest opinions of the, of the people. And this is why I'm concerned about what's happening with the Democratic Party. I can't trust that there are any honest opinions coming from any of those people.\n[68:26] Michael: Well, I think that's the part like you talking about the Plato's Cave type thing is like, like I find that center left and center right have somewhat of a shared.\n[68:36] Matt: Yes.\n[68:37] Michael: Understanding. And that's pretty much like the majority of. And they may vote for Kamala or they might vote for Trump, you know, and you're definitely, I think you're seeing more people lean towards Trump or RFK than they are\n[68:51] Matt: center.\n[68:52] Michael: Yeah. Center left or center right. They're leaning more into those two cat, those two camps. And they are the Democrat side of things. And I think also you find that, you know, the center left and the center right have more in common with the, with the, and I don't mean far right in a necessary negative side, but the right. Or right. Yeah, whatever.\n[69:13] Matt: The actual right.\n[69:14] Michael: The actual right, yeah. Because it's far right just has. They just turned it into something.\n[69:19] Matt: It's been weaponized.\n[69:20] Michael: Yeah,\n[69:20] Matt: yeah.\n[69:21] Michael: Same thing with probably the far left, too. But it just. The\n[69:26] Matt: far left doesn't exist. Hadn't you heard?\n[69:28] Michael: That's right. So it's just, it's just interesting to see that there's, I think there are some shared, shared vision. But I think all of us in the center are kind of looking at this and some are just waking up to like, wait a minute, what? What? I'm not. Am I getting this? And okay, I'm just going to go along because maybe I'm not smart enough, you know, or it can't be that bad. And.\n[69:56] Matt: Yeah.\n[69:57] Michael: And then as you start to like kind of scratch more and more, you're like, wait, no, actually it is that bad.\n[70:02] Matt: Yeah.\n[70:04] Michael: So I think that's the part is like, we do, we do need to have, start coming together and agreeing on not only what has happened, but where we are right now. Having a common vision now and then, a common vision for the future and things like price controls, like, that's been done before. It's never worked. Even when they say, like, you know, taxing, oh, don't worry about it. It's only people over a hundred million dollars that are going to be tax over. Do you know what that does is those people who own the most of a lot of the things that people hold for their stock portfolio for retirement, they own shit, tons of that stuff. So if they're going to have to pay those unrealized gains,\n[70:46] Matt: they're having to sell it.\n[70:47] Michael: They have to sell it and it's going to crash everybody else's stuff.\n[70:50] Matt: Right.\n[70:51] Michael: All their investments, or they're going to flood the house with. Flood the housing market. You know, it's like,\n[70:56] Matt: yeah,\n[70:56] Michael: it just. Well, that's\n[70:57] Matt: not to mention the income tax, which was established only in the early 1900s, was only supposed to be for the top 1% of earners.\n[71:05] Michael: Oh, yeah.\n[71:06] Matt: Now it's for everybody. So tax policy tends to, once implemented, get extended to.\n[71:12] Michael: Yeah,\n[71:13] Matt: everyone. Scary stuff.\n[71:18] Michael: It is also fascinating, though.\n[71:23] Matt: Yeah. Well, I'm back to the season eight of Game of Thrones analogy. The plot points are coming fast and thick at this point, and the writers have checked out, so brace yourselves.\n[71:34] Michael: We don't know what's coming next. Yeah.\n[71:37] Matt: All right.\n[71:38] Michael: Love you guys.\n[71:38] Matt: That was Jinx.\n[71:40] Michael: Jinx.\n[71:43] Matt: You weren't supposed to talk.\n[71:44] Michael: Oh, sorry.\n[71:45] Matt: Yeah.\n[71:46] Michael: And we're going.\n[71:48] Matt: I didn't say your name. Okay. Michael.",
+    "updatedAt": "2026-12-15T16:12:18.905Z",
+    "chapters": [
+      {
+        "timestamp": "00:00",
+        "title": "Opening and Happy Episode 205"
+      },
+      {
+        "timestamp": "00:45",
+        "title": "Plato's Cave and the Bret Weinstein Conversation"
+      },
+      {
+        "timestamp": "02:45",
+        "title": "Personalized Shadows and No Shared Reality"
+      },
+      {
+        "timestamp": "05:15",
+        "title": "A Post Truth Society and the Venn Diagram"
+      },
+      {
+        "timestamp": "07:15",
+        "title": "Good Faith Conversations and Meeting in Person"
+      },
+      {
+        "timestamp": "10:45",
+        "title": "Violence Abstraction and Remote Work"
+      },
+      {
+        "timestamp": "15:15",
+        "title": "Showing Up and Working in the Same Building"
+      },
+      {
+        "timestamp": "19:45",
+        "title": "Language Metaphor Therapy and Interpreting Shadows"
+      },
+      {
+        "timestamp": "26:15",
+        "title": "COVID the Assassination Attempt and Unreconciled Stories"
+      },
+      {
+        "timestamp": "31:15",
+        "title": "The Conventions Silo and the Democratic Party"
+      },
+      {
+        "timestamp": "39:15",
+        "title": "Biden's Letter Interviews and Return on Investment"
+      },
+      {
+        "timestamp": "43:15",
+        "title": "Leadership Podcasts and Candidates"
+      },
+      {
+        "timestamp": "52:45",
+        "title": "The Machine Unanswered Questions and the 1990s"
+      },
+      {
+        "timestamp": "60:30",
+        "title": "The Election as a Job Interview"
+      },
+      {
+        "timestamp": "64:30",
+        "title": "Back to Plato's Cave and a Shared Vision"
+      }
+    ]
   },
   {
     "number": 206,
